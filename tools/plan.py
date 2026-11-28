@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import math
 import random
+import re
 from pathlib import Path
 
 from annex import ANNEX_CUSTOMERS, ANNEX_TICKETS, FORCED_ORDER_PRODUCTS, FORCED_ORDER_STATUS
@@ -149,6 +150,27 @@ def _quantity(rng: random.Random, pid: int) -> int:
     return rng.choice([2, 3, 3, 4, 5, 5, 6, 8, 10, 12, 15, 20])
 
 
+# Sociétés commerciales (forme juridique dans la raison sociale) : jusqu'à 12 sièges sur les plateformes
+LEGAL_FORM_RE = re.compile(r"\b(SA|SAS|SASU|SARL)\b")
+SEATS_COMPANY = ([1, 2, 3, 4, 5, 6, 8, 10, 12], [16, 16, 14, 12, 10, 9, 8, 7, 8])
+SEATS_OTHER = ([1, 2, 3], [55, 30, 15])
+
+
+def _final_quantity(pid: int, drawn: int, cust: dict, cid: int, seq: int) -> int:
+    """Quantité facturée selon le modèle tarifaire actuel.
+
+    Le tirage aléatoire d'origine (`drawn`) est conservé pour ne pas décaler le générateur :
+    le plan reste identique et chaque ticket du corpus correspond toujours à la même commande.
+    """
+    if pid in (1, 2, 3):          # accompagnement annuel : un engagement d'un an
+        return 1
+    if pid in (4, 5):             # plateformes : nombre de sièges
+        local = random.Random(f"seats-{cid}-{seq}-{pid}")
+        values, weights = SEATS_COMPANY if LEGAL_FORM_RE.search(cust["company_name"]) else SEATS_OTHER
+        return local.choices(values, weights=weights, k=1)[0]
+    return drawn
+
+
 def _order_days(rng: random.Random, n: int) -> list[float]:
     """Dates de commande (en jours avant le seed) ; ~62 % sur les 6 derniers mois."""
     days = []
@@ -216,7 +238,7 @@ def plan_orders(rng: random.Random, customers: list[dict]) -> tuple[list[dict], 
                     p = _weighted(rng, candidates, w)
                     if p not in pids:
                         pids.append(p)
-            items = [{"product_id": p, "quantity": _quantity(rng, p)} for p in pids]
+            items = [{"product_id": p, "quantity": _final_quantity(p, _quantity(rng, p), cust, cid, seq)} for p in pids]
             orders.append({
                 "customer_id": cid, "seq": seq, "days_ago": d, "hour": _business_hour(rng),
                 "items": items, "status": None,
@@ -317,12 +339,15 @@ def _order_label(order: dict) -> list[str]:
     out = []
     for it in order["items"]:
         p = PRODUCTS_BY_ID[it["product_id"]]
+        q = it["quantity"]
         if p["unit_label"] == "jour":
-            out.append(f"{p['name']} ({it['quantity']} jours)")
+            out.append(f"{p['name']} ({q} jours)")
         elif p["unit_label"] == "session":
-            out.append(f"{p['name']} ({it['quantity']} session{'s' if it['quantity'] > 1 else ''})")
+            out.append(f"{p['name']} ({q} session{'s' if q > 1 else ''})")
+        elif p["unit_label"] == "an":
+            out.append(f"{p['name']} (engagement d'un an, 45 semaines)")
         else:
-            out.append(p["name"])
+            out.append(f"{p['name']} ({q} siège{'s' if q > 1 else ''})")
     return out
 
 

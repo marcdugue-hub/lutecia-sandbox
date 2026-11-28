@@ -154,9 +154,19 @@ main { flex: 1; padding: 40px 0 72px; }
 .product { display: flex; flex-direction: column; gap: 12px; }
 .product h3 { margin: 0; font-size: 1.6rem; }
 .product p { font-size: .94rem; color: #4a3f38; margin: 0; flex: 1; }
-.price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--border); padding-top: 14px; }
+.price { border-top: 1px solid var(--border); padding-top: 14px; display: grid; gap: 4px; }
+.price-main { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .price strong { font: 400 1.9rem var(--serif); }
 .price span { font-size: .85rem; color: var(--muted); }
+.price-old { font: 400 1.25rem var(--serif); color: var(--muted); }
+.price-note { font-size: .82rem; color: var(--muted); }
+.price-save { font-size: .85rem; font-weight: 500; color: var(--orange-fonce); }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.offer-flag {
+  display: inline-block; font-family: var(--mono); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase;
+  padding: 3px 10px; border-radius: var(--r-pill); border: 1px solid var(--charbon); color: var(--charbon);
+}
+.offer-discount { background: var(--orange); border-color: var(--orange); color: #fff; }
 .add-row { display: flex; gap: 10px; align-items: center; }
 .qty { display: inline-flex; align-items: center; border: 1px solid var(--border-strong); border-radius: var(--r-pill); overflow: hidden; }
 .qty button { width: 34px; height: 36px; border: 0; background: transparent; font-size: 1.1rem; cursor: pointer; color: var(--charbon); }

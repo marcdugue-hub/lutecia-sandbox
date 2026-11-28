@@ -19,8 +19,10 @@ CREATE TABLE IF NOT EXISTS products (
     category       TEXT    NOT NULL CHECK (category IN ('Accompagnement', 'Plateforme IA', 'Formation', 'Conseil')),
     name           TEXT    NOT NULL,
     description    TEXT    NOT NULL,
-    unit_price_ht  REAL    NOT NULL,
-    unit_label     TEXT    NOT NULL CHECK (unit_label IN ('jour', 'abonnement annuel', 'session'))
+    unit_price_ht  REAL    NOT NULL,          -- prix facturé par unité (remise incluse)
+    unit_label     TEXT    NOT NULL CHECK (unit_label IN ('an', 'siège / an', 'session', 'jour')),
+    undiscounted_price_ht REAL,              -- prix avant remise, s'il y en a une
+    pricing_note   TEXT                       -- détail du calcul du prix
 );
 
 CREATE TABLE IF NOT EXISTS orders (

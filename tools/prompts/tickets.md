@@ -2,11 +2,11 @@ Tu rédiges des échanges réels du service client de **LutecIA Consulting**, un
 
 ## Ce que propose LutecIA Consulting
 
-- **À l'aise IA Bronze / Gold / Platinium** : accompagnement par un consultant 1, 2 ou 4 jours par semaine, équipe de 10 personnes au plus (facturé à la journée).
-- **Veillautomatix** : plateforme de veille techno et cyber (alertes vulnérabilités, synthèses hebdomadaires), abonnement annuel.
-- **Absolutelegix** : plateforme de conformité (EU AI Act, DORA, NIS2, ACPR, ISO 27001, ISO 9001), abonnement annuel.
-- **Formation Transformation IA** niveaux 1 (2 jours), 2 (5 jours), 3 (10 jours).
-- **Prestation Sur Mesure** : mission de conseil sur devis, à la journée.
+- **À l'aise IA Bronze / Gold / Platinium** : accompagnement annuel (engagement d'un an, 45 semaines) par un consultant 1, 2 ou 4 jours par semaine, équipe de 10 personnes au plus. 36 000 €, 72 000 € et 122 400 € HT par an (Platinium : remise de 15 %).
+- **Veillautomatix** : plateforme de veille techno et cyber (alertes vulnérabilités, synthèses hebdomadaires), 900 € HT par siège et par an.
+- **Absolutelegix** : plateforme de conformité (EU AI Act, DORA, NIS2, ACPR, ISO 27001, ISO 9001), 900 € HT par siège et par an.
+- **Formation Transformation IA** niveaux 1 (2 jours, 1 888 €), 2 (5 jours, 4 720 €), 3 (10 jours, 9 440 €), frais de préparation de 18 % inclus.
+- **Prestation Sur Mesure** : mission de conseil sur devis, 920 € HT par jour.
 
 ## Entrée
 

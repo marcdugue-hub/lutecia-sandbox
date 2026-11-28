@@ -1310,7 +1310,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe vous demande l'annulation de la commande {order_number} et le remboursement des 4 000 euros HT que nous avons réglés. Après les deux premières journées du niveau 2, il est très clair que la formation ne correspond ni au niveau de nos six collaborateurs ni à ce qui nous avait été présenté lors de la signature. Le formateur a lu ses slides, point. J'ai déjà signalé le problème à deux reprises à votre équipe commerciale sans recevoir de réponse précise.\n\nSi ce dossier n'est pas réglé cette semaine, je transmettrai l'ensemble des échanges à notre direction juridique et je reconsidérerons toute collaboration future avec LutecIA. Je compte sur une réponse écrite.\n\nSamia Haddad\nDirectrice générale, Monde Interactif Sud SAS"
+    "content": "Bonjour,\n\nJe vous demande l'annulation de la commande {order_number} et le remboursement des 4 720 euros HT que nous avons réglés. Après les deux premières journées du niveau 2, il est très clair que la formation ne correspond ni au niveau de nos six collaborateurs ni à ce qui nous avait été présenté lors de la signature. Le formateur a lu ses slides, point. J'ai déjà signalé le problème à deux reprises à votre équipe commerciale sans recevoir de réponse précise.\n\nSi ce dossier n'est pas réglé cette semaine, je transmettrai l'ensemble des échanges à notre direction juridique et je reconsidérerons toute collaboration future avec LutecIA. Je compte sur une réponse écrite.\n\nSamia Haddad\nDirectrice générale, Monde Interactif Sud SAS"
    },
    {
     "sender": "support",
@@ -1517,7 +1517,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Arrizabalaga,\n\nLa reconduction se fait aux mêmes conditions que la commande {order_number}, soit 14 400 euros HT pour l'année. Pas besoin de nouveau contrat : je vous joins le bon de commande pré-rempli à signer et à nous retourner. Votre accès reste actif sans interruption.\n\nAurélie Gauthier\nService client LutecIA Consulting"
+    "content": "Bonjour Monsieur Arrizabalaga,\n\nLa reconduction se fait aux mêmes conditions que la commande {order_number}, soit 1 800 euros HT pour l'année. Pas besoin de nouveau contrat : je vous joins le bon de commande pré-rempli à signer et à nous retourner. Votre accès reste actif sans interruption.\n\nAurélie Gauthier\nService client LutecIA Consulting"
    }
   ]
  },
@@ -1616,7 +1616,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Nous avons commandé 10 jours de Bronze, or l'offre correspondait à un accompagnement pour l'équipe de direction, pas pour l'ensemble des services comme nous l'avions compris. Nous demandons l'annulation de la commande et le remboursement de l'acompte versé.\n\nCorentin Nowak\nDirecteur administratif et financier, Nordhalle SCOP"
+    "content": "Nous avons commandé un accompagnement Bronze d'un an, or l'offre correspondait à un accompagnement pour l'équipe de direction, pas pour l'ensemble des services comme nous l'avions compris. Nous demandons l'annulation de la commande et le remboursement de l'acompte versé.\n\nCorentin Nowak\nDirecteur administratif et financier, Nordhalle SCOP"
    },
    {
     "sender": "support",
@@ -1655,7 +1655,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Je vous écris pour annuler la commande Gold de 40 jours. La direction a décidé en interne d'arrêter le projet de digitalisation de la maintenance, et il n'est plus question de le mener avec un consultant externe pour le moment. Nous avons versé un acompte : pourriez-vous m'indiquer la procédure et le montant qui peut être restitué ? Je reste disponible pour un échange si besoin.\n\nXavier Etcheverry\nResponsable achats, Étampage Basque SARL, Hendaye"
+    "content": "Je vous écris pour annuler la commande Gold d'un an. La direction a décidé en interne d'arrêter le projet de digitalisation de la maintenance, et il n'est plus question de le mener avec un consultant externe pour le moment. Nous avons versé un acompte : pourriez-vous m'indiquer la procédure et le montant qui peut être restitué ? Je reste disponible pour un échange si besoin.\n\nXavier Etcheverry\nResponsable achats, Étampage Basque SARL, Hendaye"
    },
    {
     "sender": "support",
@@ -1759,7 +1759,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur,\n\nSuite aux deux premières journées de formation, nous ne sommes pas satisfaits du contenu ni de son adéquation avec nos besoins. Nous demandons l'annulation de l'ensemble de la commande, à savoir l'abonnement Absolutelegix, la formation niveau 1 en deux sessions et l'accompagnement Bronze de 16 jours.\n\nAnaïs Teyssandier\nResponsable conformité, Pavages du Quercy"
+    "content": "Madame, Monsieur,\n\nSuite aux deux premières journées de formation, nous ne sommes pas satisfaits du contenu ni de son adéquation avec nos besoins. Nous demandons l'annulation de l'ensemble de la commande, à savoir l'abonnement Absolutelegix, la formation niveau 1 en deux sessions et l'accompagnement Bronze d'un an.\n\nAnaïs Teyssandier\nResponsable conformité, Pavages du Quercy"
    },
    {
     "sender": "support",
@@ -1927,7 +1927,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Je dois annuler la commande d'accompagnement Bronze de 12 jours. On vient de perdre un gros chantier et la direction gèle toutes les dépenses jusqu'à nouvel ordre. Le démarrage était prévu dans trois semaines, donc rien n'a commencé. Pouvez-vous me confirmer l'annulation rapidement ? Merci.\n\nSandrine Vuillemin, gérante"
+    "content": "Je dois annuler la commande d'accompagnement Bronze d'un an. On vient de perdre un gros chantier et la direction gèle toutes les dépenses jusqu'à nouvel ordre. Le démarrage était prévu dans trois semaines, donc rien n'a commencé. Pouvez-vous me confirmer l'annulation rapidement ? Merci.\n\nSandrine Vuillemin, gérante"
    },
    {
     "sender": "support",
@@ -2118,23 +2118,23 @@
   ]
  },
  "T0155": {
-  "subject": "renouvellement, 55 sièges",
+  "subject": "renouvellement, 6 sièges",
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, il faut qu'on renouvelle Absolutelegix avant la fin du mois, le contrat actuel expire. On passerait de 40 à 55 utilisateurs, est-ce que le tarif reste le même ? Dites-moi le montant, merci.\n\nMathieu Zanetti, DSI"
+    "content": "Bonjour, il faut qu'on renouvelle Absolutelegix avant la fin du mois, le contrat actuel expire. On passerait de 1 à 6 utilisateurs, est-ce que le tarif reste le même ? Dites-moi le montant, merci.\n\nMathieu Zanetti, DSI"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Zanetti,\n\nCela fait 55 utilisateurs en abonnement annuel. Je vous envoie le devis en pièce jointe : le tarif dégressif s'applique aux quinze sièges supplémentaires, et le total figure en bas du devis.\n\nKarim"
+    "content": "Bonjour Monsieur Zanetti,\n\nCela fait 6 utilisateurs en abonnement annuel. Je vous envoie le devis en pièce jointe : chaque siège est facturé 900 euros HT par an, soit 5 400 euros HT pour les six sièges, et le total figure en bas du devis.\n\nKarim"
    },
    {
     "sender": "client",
-    "content": "Le devis ne correspond pas au tarif négocié à la signature. Il me semble qu'on nous applique le tarif de base sur les 55 sièges. Pouvez-vous revérifier ?\n\nMZ"
+    "content": "Le devis ne correspond pas au tarif négocié à la signature. Il me semble qu'on nous applique le tarif de base sur les 6 sièges. Pouvez-vous revérifier ?\n\nMZ"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Zanetti,\n\nVous avez raison, le tarif de première année était appliqué à l'ensemble des sièges. J'ai corrigé le devis, la version révisée est jointe, et le tarif négocié reste valable pour les quarante premiers sièges. Le renouvellement reste dans les temps.\n\nKarim Bensaïd"
+    "content": "Bonjour Monsieur Zanetti,\n\nVous avez raison, le tarif de première année était appliqué à l'ensemble des sièges. J'ai corrigé le devis, la version révisée est jointe, et le tarif négocié reste valable pour le siège existant. Le renouvellement reste dans les temps.\n\nKarim Bensaïd"
    }
   ]
  },
@@ -2718,7 +2718,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe dois dire que l'expérience me laisse perplexe. Nous avons acheté six jours d'accompagnement, et à ce jour je n'ai reçu aucun compte rendu de la dernière journée, pourtant annoncée comme la plus importante pour nos services juridiques. Le consultant nous a dit au téléphone que « le document partait ». Il est parti où ? Je dois faire signer le bon à mon directeur général, et je ne peux pas présenter un travail sans trace écrite. Un cabinet qui vend de la traçabilité et de la conformité devrait commencer par en produire une. Je souhaite une réponse écrite et une date de transmission.\n\nCordialement,\nJérôme Técher"
+    "content": "Bonjour,\n\nJe dois dire que l'expérience me laisse perplexe. Nous avons acheté un accompagnement Bronze d'un an, et à ce jour je n'ai reçu aucun compte rendu de la dernière journée, pourtant annoncée comme la plus importante pour nos services juridiques. Le consultant nous a dit au téléphone que « le document partait ». Il est parti où ? Je dois faire signer le bon à mon directeur général, et je ne peux pas présenter un travail sans trace écrite. Un cabinet qui vend de la traçabilité et de la conformité devrait commencer par en produire une. Je souhaite une réponse écrite et une date de transmission.\n\nCordialement,\nJérôme Técher"
    },
    {
     "sender": "support",
@@ -3319,7 +3319,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur, je constate que les quatre jours d'accompagnement prévus au contrat sont arrivés à leur terme sans que j'aie reçu le moindre document de synthèse. Votre proposition initiale évoquait un rapport d'état des lieux de nos pratiques IA et une matrice des risques. Je souhaite savoir ce qui est livré concrètement, et dans quel délai. Mon comité de direction attend ces éléments pour valider la suite. Cordialement, J.-P. Cassagne, DSI, Banque Rhodanienne de Crédit"
+    "content": "Madame, Monsieur, je constate que les quatre premières semaines de l'accompagnement annuel prévu au contrat sont écoulées sans que j'aie reçu le moindre document de synthèse. Votre proposition initiale évoquait un rapport d'état des lieux de nos pratiques IA et une matrice des risques. Je souhaite savoir ce qui est livré concrètement, et dans quel délai. Mon comité de direction attend ces éléments pour valider la suite. Cordialement, J.-P. Cassagne, DSI, Banque Rhodanienne de Crédit"
    },
    {
     "sender": "support",
@@ -4024,7 +4024,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur,\n\nDans le cadre de la mise en place des règles d'usage de l'IA au sein de la collectivité, nous souhaitons prolonger l'accompagnement de quelques semaines. Il s'agirait notamment de finaliser la charte et d'accompagner deux services, l'état civil et les finances. Nous avons bien noté la limite de six jours du contrat initial.\n\nPourriez-vous nous adresser une proposition de prolongation, avec le nombre de jours, les dates possibles et le tarif applicable ? Nous devons inscrire ce point au prochain conseil municipal.\n\nDans l'attente de votre proposition, je vous prie d'agréer l'expression de mes salutations distinguées.\n\nJérôme Técher\nDirecteur des affaires juridiques, Ville de Saint-Pierre"
+    "content": "Madame, Monsieur,\n\nDans le cadre de la mise en place des règles d'usage de l'IA au sein de la collectivité, nous souhaitons prolonger l'accompagnement de quelques semaines. Il s'agirait notamment de finaliser la charte et d'accompagner deux services, l'état civil et les finances. Nous avons bien noté que le contrat initial court sur un an.\n\nPourriez-vous nous adresser une proposition de prolongation, avec le nombre de jours, les dates possibles et le tarif applicable ? Nous devons inscrire ce point au prochain conseil municipal.\n\nDans l'attente de votre proposition, je vous prie d'agréer l'expression de mes salutations distinguées.\n\nJérôme Técher\nDirecteur des affaires juridiques, Ville de Saint-Pierre"
    }
   ]
  },
@@ -4175,7 +4175,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur,\n\nJe vous écris au sujet de l'accompagnement de notre SCOP, commande en Bronze (8 jours). Après les deux premières journées, nous constatons que le consultant affecté a un calendrier très chargé, qui ne lui permet pas de suivre nos réunions de coordination.\n\nNous souhaitons donc étudier la possibilité de changer de consultant pour la suite, en gardant le même périmètre. Pour que cela soit compatible avec notre planning, il nous faudrait une réponse d'ici la fin du mois. Je souhaite savoir d'abord si ce changement est possible sans frais, ensuite s'il existe un consultant disponible dès la semaine prochaine, et enfin si le nouveau consultant pourra reprendre les travaux déjà réalisés.\n\nCordialement, Maialen Lacoste, responsable administrative, SCOP Atelier Bidarte"
+    "content": "Madame, Monsieur,\n\nJe vous écris au sujet de l'accompagnement de notre SCOP, commande en Bronze (engagement d'un an). Après les deux premières journées, nous constatons que le consultant affecté a un calendrier très chargé, qui ne lui permet pas de suivre nos réunions de coordination.\n\nNous souhaitons donc étudier la possibilité de changer de consultant pour la suite, en gardant le même périmètre. Pour que cela soit compatible avec notre planning, il nous faudrait une réponse d'ici la fin du mois. Je souhaite savoir d'abord si ce changement est possible sans frais, ensuite s'il existe un consultant disponible dès la semaine prochaine, et enfin si le nouveau consultant pourra reprendre les travaux déjà réalisés.\n\nCordialement, Maialen Lacoste, responsable administrative, SCOP Atelier Bidarte"
    },
    {
     "sender": "support",
@@ -4413,7 +4413,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nLes dates que vous nous avez proposées pour À l'aise IA Bronze (8 jours) tombent exactement sur notre période de clôture annuelle et sur la préparation du contrôle de l'ACPR. Toute l'équipe sera mobilisée, je ne vois pas comment nos collaborateurs pourraient être disponibles deux jours par semaine à ce moment-là. J'ai donc décidé d'annuler la commande {order_number}, comme je l'ai indiqué par téléphone à votre service commercial. Pouvez-vous me confirmer par écrit cette annulation et les conditions de remboursement de l'acompte ? Je m'étonne aussi qu'on ait proposé ces créneaux sans vérifier notre calendrier alors que nous avions indiqué nos contraintes dès le départ. Merci de répondre vite, notre direction financière attend ce document.\n\nNathalie Antoine\nDRH, Prévoyance Ardresis, Arras"
+    "content": "Bonjour,\n\nLes dates que vous nous avez proposées pour À l'aise IA Bronze (engagement d'un an) tombent exactement sur notre période de clôture annuelle et sur la préparation du contrôle de l'ACPR. Toute l'équipe sera mobilisée, je ne vois pas comment nos collaborateurs pourraient être disponibles un jour par semaine à ce moment-là. J'ai donc décidé d'annuler la commande {order_number}, comme je l'ai indiqué par téléphone à votre service commercial. Pouvez-vous me confirmer par écrit cette annulation et les conditions de remboursement de l'acompte ? Je m'étonne aussi qu'on ait proposé ces créneaux sans vérifier notre calendrier alors que nous avions indiqué nos contraintes dès le départ. Merci de répondre vite, notre direction financière attend ce document.\n\nNathalie Antoine\nDRH, Prévoyance Ardresis, Arras"
    },
    {
     "sender": "support",
@@ -4572,7 +4572,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, on passe de 8 à 13 personnes sur le Platinium (24 jours). Ça change quoi au contrat ? Le devis reste le même ou il faut un avenant ? Il me faut une réponse vite, je dois valider avec le CODIR jeudi. Massimo Ferrante\nEnvoyé de mon iPhone"
+    "content": "Bonjour, on passe de 8 à 13 personnes sur le Platinium (engagement d'un an). Ça change quoi au contrat ? Le devis reste le même ou il faut un avenant ? Il me faut une réponse vite, je dois valider avec le CODIR jeudi. Massimo Ferrante\nEnvoyé de mon iPhone"
    },
    {
     "sender": "support",
@@ -4632,7 +4632,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous annulons la commande {order_number} (Bronze 16 jours et formation niveau 1 en deux sessions, 16 000 euros HT). Le démarrage prévu est repoussé de plus de deux mois, ce qui n'est plus compatible avec le calendrier de notre financement. Merci de nous confirmer l'annulation et les modalités de remboursement des sommes déjà versées.\n\nCordialement,\nRaphaël Gomez\nChef de projet transformation, GIE Pôle Mécanique Occitan"
+    "content": "Bonjour,\n\nNous annulons la commande {order_number} (accompagnement Bronze d'un an et formation niveau 1 en deux sessions, 39 776 euros HT). Le démarrage prévu est repoussé de plus de deux mois, ce qui n'est plus compatible avec le calendrier de notre financement. Merci de nous confirmer l'annulation et les modalités de remboursement des sommes déjà versées.\n\nCordialement,\nRaphaël Gomez\nChef de projet transformation, GIE Pôle Mécanique Occitan"
    },
    {
     "sender": "support",
@@ -4736,7 +4736,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous avons ouvert l'accès à la plateforme à une quinzaine d'agents du service juridique et des finances. Je n'arrive pas à retirer les droits de deux anciens collègues partis le mois dernier. Le DSI doit auditer les accès en fin de trimestre et la direction générale s'en est inquiétée. Merci de me dire comment procéder. Michel Papon"
+    "content": "Bonjour, nous avons ouvert l'accès à la plateforme à trois agents du service juridique et des finances. Je n'arrive pas à retirer les droits de deux anciens collègues partis le mois dernier. Le DSI doit auditer les accès en fin de trimestre et la direction générale s'en est inquiétée. Merci de me dire comment procéder. Michel Papon"
    },
    {
     "sender": "support",
@@ -4774,7 +4774,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous avons bien reçu votre questionnaire, merci. Une question de plus : pour les vingt jours d'accompagnement Gold, le consultant doit-il avoir accès à nos outils internes, notamment l'intranet et la plateforme RH ? Notre DSI demande les prérequis d'accès avant de valider quoi que ce soit.\nCordialement, Jacqueline Ferreira"
+    "content": "Bonjour, nous avons bien reçu votre questionnaire, merci. Une question de plus : pour l'accompagnement Gold d'un an, le consultant doit-il avoir accès à nos outils internes, notamment l'intranet et la plateforme RH ? Notre DSI demande les prérequis d'accès avant de valider quoi que ce soit.\nCordialement, Jacqueline Ferreira"
    },
    {
     "sender": "support",
@@ -4907,7 +4907,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous devons former douze personnes sur À l'aise IA Bronze (24 jours) au lieu des dix prévues dans l'offre. Je m'interroge sur trois points. Premièrement, quel est le coût des deux personnes supplémentaires ? Deuxièmement, la charge de vos consultants : nous ne voulons pas que les deux derniers arrivés soient laissés de côté pendant les exercices. Troisièmement, les participants vont travailler sur nos process de stock et sur des fichiers clients, je veux savoir comment ces données sont traitées. Pouvez-vous me répondre point par point ? Merci,\n\nErwan Caradec\nResponsable SI, Caradec Pièces Détachées, Morlaix"
+    "content": "Bonjour,\n\nNous devons former douze personnes sur À l'aise IA Bronze (engagement d'un an) au lieu des dix prévues dans l'offre. Je m'interroge sur trois points. Premièrement, quel est le coût des deux personnes supplémentaires ? Deuxièmement, la charge de vos consultants : nous ne voulons pas que les deux derniers arrivés soient laissés de côté pendant les exercices. Troisièmement, les participants vont travailler sur nos process de stock et sur des fichiers clients, je veux savoir comment ces données sont traitées. Pouvez-vous me répondre point par point ? Merci,\n\nErwan Caradec\nResponsable SI, Caradec Pièces Détachées, Morlaix"
    },
    {
     "sender": "support",
@@ -4968,7 +4968,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous avions convenu de huit journées en présentiel. Vous nous avez informés hier que trois d'entre elles basculeraient en distanciel, sans nous consulter. Nos équipes sont en production et ne peuvent pas rester devant un écran pendant une journée entière. Nous demandons le maintien du présentiel ou un avoir correspondant aux journées concernées.\n\nCordialement,\nKarim Benali\nDirecteur général, Pâtisserie Orientale Atlantique"
+    "content": "Bonjour,\n\nNous avions convenu d'un accompagnement Bronze en présentiel, avec un jour par semaine sur site. Vous nous avez informés hier que trois de ces journées basculeraient en distanciel, sans nous consulter. Nos équipes sont en production et ne peuvent pas rester devant un écran pendant une journée entière. Nous demandons le maintien du présentiel ou un avoir correspondant aux journées concernées.\n\nCordialement,\nKarim Benali\nDirecteur général, Pâtisserie Orientale Atlantique"
    },
    {
     "sender": "support",
@@ -4981,7 +4981,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je souhaite annuler la commande À l'aise IA Gold (24 jours). Les premières journées ne correspondent pas à ce que j'attendais, mes consultants passent beaucoup de temps sur des notions basiques. Est-ce qu'on peut arrêter ? Et est-ce qu'on est remboursé des journées non réalisées ?\nNadia Hamdi"
+    "content": "Bonjour, je souhaite annuler la commande À l'aise IA Gold (engagement d'un an). Les premières journées ne correspondent pas à ce que j'attendais, mes consultants passent beaucoup de temps sur des notions basiques. Est-ce qu'on peut arrêter ? Et est-ce qu'on est remboursé des journées non réalisées ?\nNadia Hamdi"
    },
    {
     "sender": "support",
@@ -5084,7 +5084,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Dorothée, oui, la rédaction des règles d'usage est incluse dans les trente-deux jours Platinium. Je vous conseille de faire valider le texte par la direction, avec une passe du comité conformité pour les points techniques, car les règles engagent l'entreprise. Pour les outils gratuits, la pratique courante est de les intégrer : on fait un inventaire, puis on classe les usages en autorisés, tolérés ou interdits. Le consultant peut commencer cet inventaire dès la semaine prochaine.\nMathilde Roux-Ferrand"
+    "content": "Bonjour Dorothée, oui, la rédaction des règles d'usage est incluse dans l'accompagnement Platinium annuel. Je vous conseille de faire valider le texte par la direction, avec une passe du comité conformité pour les points techniques, car les règles engagent l'entreprise. Pour les outils gratuits, la pratique courante est de les intégrer : on fait un inventaire, puis on classe les usages en autorisés, tolérés ou interdits. Le consultant peut commencer cet inventaire dès la semaine prochaine.\nMathilde Roux-Ferrand"
    }
   ]
  },
@@ -5232,7 +5232,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous voulons ajouter quatre formateurs internes à la formation, on passerait de dix à quatorze participants. Est-ce possible sur À l'aise IA Gold (16 jours) ou faut-il un autre contrat ? Cordialement,\nPascal Colonna"
+    "content": "Bonjour, nous voulons ajouter quatre formateurs internes à la formation, on passerait de dix à quatorze participants. Est-ce possible sur À l'aise IA Gold (engagement d'un an) ou faut-il un autre contrat ? Cordialement,\nPascal Colonna"
    },
    {
     "sender": "support",
@@ -5253,7 +5253,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Éric, le point peut se faire en visio. Je vous propose jeudi matin ou vendredi en début d'après-midi, dites-moi ce qui convient à votre direction. Le périmètre n'a pas bougé, les 20 jours restent sur les deux axes validés au lancement. Je vous envoie l'invitation dès votre retour. Céline"
+    "content": "Bonjour Éric, le point peut se faire en visio. Je vous propose jeudi matin ou vendredi en début d'après-midi, dites-moi ce qui convient à votre direction. Le périmètre n'a pas bougé, l'accompagnement annuel reste sur les deux axes validés au lancement. Je vous envoie l'invitation dès votre retour. Céline"
    }
   ]
  },
@@ -5555,11 +5555,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, il faudrait décaler la journée d'intervention prévue la semaine prochaine. Notre directeur de site reçoit l'inspection du travail ce jour-là et toute l'équipe RH sera mobilisée. Peut-on la reporter à la semaine d'après ? Et est-ce que ça change le nombre de jours facturés sur la commande ? Chantal Mercier, DRH, Mercier Compétences"
+    "content": "Bonjour, il faudrait décaler la journée d'intervention prévue la semaine prochaine. Notre directeur de site reçoit l'inspection du travail ce jour-là et toute l'équipe RH sera mobilisée. Peut-on la reporter à la semaine d'après ? Et est-ce que ça change la facturation de la commande ? Chantal Mercier, DRH, Mercier Compétences"
    },
    {
     "sender": "support",
-    "content": "Bonjour Chantal, pas de souci pour le report. Le consultant peut intervenir le mardi de la semaine suivante. Le total de vos huit jours ne change pas, la journée déplacée s'ajoute simplement en fin de planning. Ce créneau vous convient-il ? Mathilde Roux-Ferrand"
+    "content": "Bonjour Chantal, pas de souci pour le report. Le consultant peut intervenir le mardi de la semaine suivante. Le total de votre accompagnement annuel ne change pas, la journée déplacée s'ajoute simplement en fin de planning. Ce créneau vous convient-il ? Mathilde Roux-Ferrand"
    },
    {
     "sender": "client",
@@ -5849,7 +5849,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je reviens vers vous au sujet de l'annulation de notre commande. Vous nous aviez indiqué que la prestation de six jours comprenait la formation niveau 2, alors que notre devis ne la mentionnait pas. Je n'ai aucune intention de payer une prestation qui n'était pas prévue. Je veux une confirmation écrite de l'annulation et de la non-facturation. Yasmine Benali"
+    "content": "Bonjour, je reviens vers vous au sujet de l'annulation de notre commande. Vous nous aviez indiqué que la prestation annuelle comprenait la formation niveau 2, alors que notre devis ne la mentionnait pas. Je n'ai aucune intention de payer une prestation qui n'était pas prévue. Je veux une confirmation écrite de l'annulation et de la non-facturation. Yasmine Benali"
    },
    {
     "sender": "support",
@@ -6395,7 +6395,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe voulais vous remercier pour ces trois mois d'attente entre la signature du bon de commande et le premier appel de votre consultant. Pendant ce temps, nos équipes ont réglé le problème avec un prestataire local, et nous n'avons plus besoin de l'accompagnement Bronze de huit jours. Je vous écris donc pour annuler.\n\nJe constate que le délai de démarrage n'apparaissait nulle part dans le devis, ce qui est dommage pour une commande censée servir à un projet urgent. Je compte sur le remboursement de l'acompte et sur une confirmation écrite de l'annulation.\n\nBonne fin de journée.\n\nOlivier Rolin"
+    "content": "Bonjour,\n\nJe voulais vous remercier pour ces trois mois d'attente entre la signature du bon de commande et le premier appel de votre consultant. Pendant ce temps, nos équipes ont réglé le problème avec un prestataire local, et nous n'avons plus besoin de l'accompagnement Bronze d'un an. Je vous écris donc pour annuler.\n\nJe constate que le délai de démarrage n'apparaissait nulle part dans le devis, ce qui est dommage pour une commande censée servir à un projet urgent. Je compte sur le remboursement de l'acompte et sur une confirmation écrite de l'annulation.\n\nBonne fin de journée.\n\nOlivier Rolin"
    },
    {
     "sender": "support",
@@ -6421,7 +6421,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous avons suivi la dernière journée de l'accompagnement Bronze le mois passé. Le compte rendu promis à la fin de la séance n'est jamais arrivé, ni dans ma boîte ni dans celle de notre chef de projet. Pendant ce temps, mon comité syndical attend le bilan pour décider de la suite. Je rappelle que nous avons six jours au total et qu'une partie du travail a été faite sans trace écrite.\n\nJe vous demande de nous transmettre le compte rendu complet et la liste des décisions prises ce jour-là, rapidement. Veuillez agréer mes salutations distinguées.\n\nMélanie Cros\nDirectrice générale des services\nSyndicat intercommunal des eaux de la vallée de l'Orb"
+    "content": "Bonjour,\n\nNous avons suivi la dernière journée de l'accompagnement Bronze le mois passé. Le compte rendu promis à la fin de la séance n'est jamais arrivé, ni dans ma boîte ni dans celle de notre chef de projet. Pendant ce temps, mon comité syndical attend le bilan pour décider de la suite. Je rappelle que nous avons un accompagnement Bronze d'un an et qu'une partie du travail a été faite sans trace écrite.\n\nJe vous demande de nous transmettre le compte rendu complet et la liste des décisions prises ce jour-là, rapidement. Veuillez agréer mes salutations distinguées.\n\nMélanie Cros\nDirectrice générale des services\nSyndicat intercommunal des eaux de la vallée de l'Orb"
    },
    {
     "sender": "support",
@@ -6434,7 +6434,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nDans le cadre de l'accompagnement Bronze de dix jours, je dois présenter à notre direction générale un bilan intermédiaire avant la clôture de l'exercice comptable. Nous avons déjà consommé environ la moitié des jours. Le directeur général souhaite connaître les cas d'usage retenus, le coût réel au regard du budget initial et les premiers gains constatés sur la facturation. Pourriez-vous préparer ce bilan, ou au minimum me fournir les éléments chiffrés ?\n\nNotre DG est en déplacement jusqu'à la fin du mois, donc une présentation en visio serait idéale. Je vous remercie par avance.\n\nArmen Hovsepian\nDirecteur administratif et financier\nCuisine d'Ouest SAS"
+    "content": "Bonjour,\n\nDans le cadre de l'accompagnement Bronze d'un an, je dois présenter à notre direction générale un bilan intermédiaire avant la clôture de l'exercice comptable. Nous avons déjà consommé environ la moitié des jours. Le directeur général souhaite connaître les cas d'usage retenus, le coût réel au regard du budget initial et les premiers gains constatés sur la facturation. Pourriez-vous préparer ce bilan, ou au minimum me fournir les éléments chiffrés ?\n\nNotre DG est en déplacement jusqu'à la fin du mois, donc une présentation en visio serait idéale. Je vous remercie par avance.\n\nArmen Hovsepian\nDirecteur administratif et financier\nCuisine d'Ouest SAS"
    },
    {
     "sender": "support",
@@ -6512,11 +6512,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe vous écris pour annuler l'accompagnement Bronze de dix jours que nous avions commandé. Le projet a été abandonné en interne : la direction a décidé de ne pas lancer le chantier de tri automatique des réclamations clients, faute de budget cette année. Je dois donc clôturer notre commande. Est-ce que les jours déjà réalisés doivent être facturés ? Je crois qu'un premier atelier a eu lieu en fin de trimestre, mais je n'ai pas la facture.\n\nEst-ce qu'on peut aussi reporter notre décision sur la plateforme de conformité ? Je ne sais plus à qui m'adresser pour ça.\n\nMerci de votre retour,\nSophie Tourneux"
+    "content": "Bonjour,\n\nJe vous écris pour annuler l'accompagnement Bronze d'un an que nous avions commandé. Le projet a été abandonné en interne : la direction a décidé de ne pas lancer le chantier de tri automatique des réclamations clients, faute de budget cette année. Je dois donc clôturer notre commande. Est-ce que les jours déjà réalisés doivent être facturés ? Je crois qu'un premier atelier a eu lieu en fin de trimestre, mais je n'ai pas la facture.\n\nEst-ce qu'on peut aussi reporter notre décision sur la plateforme de conformité ? Je ne sais plus à qui m'adresser pour ça.\n\nMerci de votre retour,\nSophie Tourneux"
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Tourneux,\n\nNous prenons acte de l'annulation. L'atelier réalisé est facturé sur la base d'une journée, la facture correspondante vous est adressée séparément. Le reste des jours n'est pas dû. Pour la plateforme de conformité, rien n'est engagé tant qu'aucun abonnement n'est signé, vous pouvez donc reporter sans frais. Je vous mets en relation avec notre équipe commerciale si vous souhaitez reprendre le projet plus tard.\n\nKarim Bensaïd"
+    "content": "Bonjour Madame Tourneux,\n\nNous prenons acte de l'annulation. L'atelier réalisé est facturé sur la base d'une journée, la facture correspondante vous est adressée séparément. Le reste de l'accompagnement n'est pas dû. Pour la plateforme de conformité, rien n'est engagé tant qu'aucun abonnement n'est signé, vous pouvez donc reporter sans frais. Je vous mets en relation avec notre équipe commerciale si vous souhaitez reprendre le projet plus tard.\n\nKarim Bensaïd"
    }
   ]
  },
@@ -6538,7 +6538,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous avons reçu la facture globale pour les deux accompagnements, l'un en Gold de trente-deux jours et l'autre en Bronze de vingt-quatre jours. Je n'arrive pas à faire correspondre les jours facturés avec les relevés de nos chefs de projet. Il y a un écart d'une journée sur la partie Bronze, probablement lié à la journée de lancement décalée.\n\nPouvez-vous me fournir un décompte par accompagnement, avec les dates de chaque journée réalisée et celles qui ont été annulées ? Cela nous permettrait de rapprocher la facture avant paiement et de la transmettre au contrôle de gestion du groupe. Je vous remercie.\n\nNadia Benkacem\nResponsable qualité, GIE Atlantique Bâti Études"
+    "content": "Bonjour,\n\nNous avons reçu la facture globale pour les deux accompagnements, l'un en Gold d'un an et l'autre en Bronze d'un an. Je n'arrive pas à faire correspondre les jours facturés avec les relevés de nos chefs de projet. Il y a un écart d'une journée sur la partie Bronze, probablement lié à la journée de lancement décalée.\n\nPouvez-vous me fournir un décompte par accompagnement, avec les dates de chaque journée réalisée et celles qui ont été annulées ? Cela nous permettrait de rapprocher la facture avant paiement et de la transmettre au contrôle de gestion du groupe. Je vous remercie.\n\nNadia Benkacem\nResponsable qualité, GIE Atlantique Bâti Études"
    },
    {
     "sender": "support",
@@ -6650,11 +6650,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, pouvez-vous me confirmer le planning des journées d'accompagnement restantes sur l'À l'aise IA Bronze ({order_number}) ? J'ai besoin des créneaux pour les bloquer dans l'agenda de la direction. Il reste deux journées à consommer. Merci\nSébastien Ropars"
+    "content": "Bonjour, pouvez-vous me confirmer le planning des journées d'accompagnement restantes sur l'À l'aise IA Bronze ({order_number}) ? J'ai besoin des créneaux pour les bloquer dans l'agenda de la direction. Il reste deux mois d'accompagnement à planifier. Merci\nSébastien Ropars"
    },
    {
     "sender": "support",
-    "content": "Bonjour Sébastien,\n\nJe vous ai bloqué le mardi de la semaine prochaine, de 10 heures à 17 heures, avec Julien. L'invitation part dans la foulée. Pour la dernière journée, on verra à la fin du mois.\n\nAurélie"
+    "content": "Bonjour Sébastien,\n\nJe vous ai bloqué le mardi de la semaine prochaine, de 10 heures à 17 heures, avec Julien. L'invitation part dans la foulée. Pour le reste du planning, on verra à la fin du mois.\n\nAurélie"
    }
   ]
  },
@@ -6766,7 +6766,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe reviens vers vous au sujet du dossier de financement que nous devons déposer pour les formations et l'accompagnement Platinium. Lors de la signature, on nous a assuré que vos prestations étaient éligibles et que le certificat Qualiopi suffisait. Or le financeur demande désormais le numéro de déclaration d'activité et une attestation précise pour le volet conseil, qui n'est pas couvert par la certification. Je ne vous cache pas que la signature s'est faite sur cet argument. Pour un engagement de 45 000 euros HT, j'attends mieux qu'un renvoi vers le site web.\n\nJocelyn Bérard\nDSI, Antilles Numérique"
+    "content": "Bonjour,\n\nJe reviens vers vous au sujet du dossier de financement que nous devons déposer pour les formations et l'accompagnement Platinium. Lors de la signature, on nous a assuré que vos prestations étaient éligibles et que le certificat Qualiopi suffisait. Or le financeur demande désormais le numéro de déclaration d'activité et une attestation précise pour le volet conseil, qui n'est pas couvert par la certification. Je ne vous cache pas que la signature s'est faite sur cet argument. Pour un engagement de 124 288 euros HT, j'attends mieux qu'un renvoi vers le site web.\n\nJocelyn Bérard\nDSI, Antilles Numérique"
    },
    {
     "sender": "support",
@@ -6805,11 +6805,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je dois annuler la commande {order_number} qui couvre l'accompagnement Bronze sur six jours. Le périmètre décrit au devis ne correspond pas à ce que nous attendions : nous voulions un travail sur les dossiers patients et la facturation, et la proposition porte sur la gestion des stocks de pharmacie. Pouvez-vous me confirmer les conditions d'annulation et les journées déjà consommées ?\n\nDr Arnaud Thierry\nDirecteur médical, Clinique des Tilleuls"
+    "content": "Bonjour, je dois annuler la commande {order_number} qui couvre l'accompagnement Bronze d'un an. Le périmètre décrit au devis ne correspond pas à ce que nous attendions : nous voulions un travail sur les dossiers patients et la facturation, et la proposition porte sur la gestion des stocks de pharmacie. Pouvez-vous me confirmer les conditions d'annulation et les journées déjà consommées ?\n\nDr Arnaud Thierry\nDirecteur médical, Clinique des Tilleuls"
    },
    {
     "sender": "support",
-    "content": "Bonjour Docteur Thierry,\n\nMerci de nous l'avoir indiqué clairement. Deux journées ont déjà été réalisées : elles restent facturées, et les quatre autres sont annulées sans frais. Je vous adresse un avoir du montant correspondant aux journées non réalisées. Si vous souhaitez un accompagnement sur les dossiers patients, notre équipe peut vous faire une nouvelle proposition.\n\nKarim Bensaïd"
+    "content": "Bonjour Docteur Thierry,\n\nMerci de nous l'avoir indiqué clairement. Deux journées ont déjà été réalisées : elles restent facturées, et le reste de l'accompagnement est annulé sans frais. Je vous adresse un avoir du montant correspondant aux journées non réalisées. Si vous souhaitez un accompagnement sur les dossiers patients, notre équipe peut vous faire une nouvelle proposition.\n\nKarim Bensaïd"
    }
   ]
  },
@@ -7283,7 +7283,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Desbordes, c'est possible. La formule Bronze se facture à la journée, aux conditions de votre devis initial. Je vous prépare un avenant pour trois jours que vous pourrez valider la semaine prochaine. Quelles dates conviennent à votre équipe ?\n\nYohann Le Bihan"
+    "content": "Bonjour Monsieur Desbordes, c'est possible. La formule Bronze est un accompagnement annuel. Pour trois jours supplémentaires, nous passons sur une prestation sur mesure à 920 euros HT la journée, soit 2 760 euros HT, aux conditions de votre devis initial. Je vous prépare un avenant que vous pourrez valider la semaine prochaine. Quelles dates conviennent à votre équipe ?\n\nYohann Le Bihan"
    }
   ]
  },
@@ -8086,11 +8086,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous souhaitons savoir si la formation de deux sessions de niveau 1 pourra être prise en charge par notre OPCO. Nous avons une enveloppe disponible, mais elle se termine en fin d'année. Quels documents devons-nous préparer de notre côté ? Et si la prise en charge est refusée, le coût reste-t-il à 3200 euros HT ? Merci à vous. Minh Vo"
+    "content": "Bonjour, nous souhaitons savoir si la formation de deux sessions de niveau 1 pourra être prise en charge par notre OPCO. Nous avons une enveloppe disponible, mais elle se termine en fin d'année. Quels documents devons-nous préparer de notre côté ? Et si la prise en charge est refusée, le coût reste-t-il à 3776 euros HT ? Merci à vous. Minh Vo"
    },
    {
     "sender": "support",
-    "content": "Bonjour Minh, la prise en charge dépend de votre OPCO, mais les dossiers de ce type sont généralement acceptés. Il vous faut le devis, la convention de formation et le programme, que nous vous fournissons dès que vous validez. En cas de refus, le montant reste bien de 3200 euros HT, rien ne change côté facturation. Mathilde"
+    "content": "Bonjour Minh, la prise en charge dépend de votre OPCO, mais les dossiers de ce type sont généralement acceptés. Il vous faut le devis, la convention de formation et le programme, que nous vous fournissons dès que vous validez. En cas de refus, le montant reste bien de 3776 euros HT, rien ne change côté facturation. Mathilde"
    }
   ]
  },
@@ -8345,11 +8345,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe reviens vers vous pour le planning des prochaines journées d'intervention de Lucas Martel. Si je ne me trompe pas il reste 6 journées sur les 24 prévues. Notre comité de direction du mois prochain veut voir les dates, donc j'aimerais un calendrier clair. Je préférerais deux journées par semaine plutôt que quatre, sauf si ça pose un problème de votre côté.\n\nBien cordialement,\nPierre-Yves Quéméner\nDirecteur administratif et financier, Vigie Média"
+    "content": "Bonjour,\n\nJe reviens vers vous pour le planning des prochaines journées d'intervention de Lucas Martel. Si je ne me trompe pas il reste 6 semaines sur les 45 de l'accompagnement. Notre comité de direction du mois prochain veut voir les dates, donc j'aimerais un calendrier clair. Je préférerais un planning fixe avec deux journées par semaine, sauf si ça pose un problème de votre côté.\n\nBien cordialement,\nPierre-Yves Quéméner\nDirecteur administratif et financier, Vigie Média"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Quéméner,\n\nVous avez bien 6 journées restantes. Je vous propose le mardi et le jeudi, une semaine sur deux, à partir de la semaine prochaine, ce qui laisse de la marge pour votre comité. Je vous envoie le détail par mail demain avec les réservations pour Lucas. Si certains jours bloquent chez vous, dites-le-moi et on ajuste.\n\nMathilde Roux-Ferrand"
+    "content": "Bonjour Monsieur Quéméner,\n\nVous avez bien 6 semaines restantes. Je vous propose le mardi et le jeudi, chaque semaine, à partir de la semaine prochaine, ce qui laisse de la marge pour votre comité. Je vous envoie le détail par mail demain avec les réservations pour Lucas. Si certains jours bloquent chez vous, dites-le-moi et on ajuste.\n\nMathilde Roux-Ferrand"
    }
   ]
  },
@@ -8514,11 +8514,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe dois vous dire que je suis un peu surprise. Quand nous avons souscrit à Veillautomatix, on nous a expliqué que la licence couvrait toute la direction technique et la conformité, soit une douzaine de personnes. Aujourd'hui je constate que la plateforme n'accepte que cinq utilisateurs, et qu'il faut ouvrir une demande pour chaque ajout. J'attends depuis trois semaines pour inviter mon collègue Adrien, ça ne donne pas une très bonne image de votre service auprès de notre comité.\n\nPouvez-vous me dire si la licence prévoit bien douze comptes et, si oui, pourquoi je n'arrive pas à les ajouter moi-même ? Je compte sur une réponse rapide.\n\nConstance Leblanc, contrôleure de gestion, Lafitte Médical, Tarbes"
+    "content": "Bonjour,\n\nJe dois vous dire que je suis un peu surprise. Quand nous avons souscrit à Veillautomatix, on nous a expliqué que la licence couvrait toute la direction technique et la conformité. Aujourd'hui je constate que la plateforme n'accepte qu'un seul utilisateur, et qu'il faut ouvrir une demande pour chaque ajout. J'attends depuis trois semaines pour inviter mon collègue Adrien, ça ne donne pas une très bonne image de votre service auprès de notre comité.\n\nPouvez-vous me dire combien de comptes la licence prévoit et, si c'est plus d'un, pourquoi je n'arrive pas à les ajouter moi-même ? Je compte sur une réponse rapide.\n\nConstance Leblanc, contrôleure de gestion, Lafitte Médical, Tarbes"
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Leblanc,\n\nVous signalez un point juste. Votre licence prévoit bien douze comptes, mais l'administration est restée bloquée à cinq, probablement à cause d'un paramétrage hérité de la première souscription. Je demande aujourd'hui à l'équipe technique de corriger cela. D'ici là, je crée moi-même le compte d'Adrien et de deux autres collègues. Les suivants pourront être ajoutés directement dans l'onglet Équipe.\n\nKarim Bensaïd"
+    "content": "Bonjour Madame Leblanc,\n\nVous signalez un point juste. Votre commande comprend un siège, donc un seul compte, et chaque collaborateur supplémentaire demande un siège en plus, facturé 900 euros HT par an. Je prépare cette demande pour Adrien dès aujourd'hui. Une fois le siège ajouté, les comptes pourront être créés directement dans l'onglet Équipe.\n\nKarim Bensaïd"
    }
   ]
  },
@@ -8855,7 +8855,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Dans le cadre de notre mission de 24 jours, mon associé souhaite connaître précisément la liste des livrables attendus en fin de mission. Il doit valider le budget auprès de notre comité, et je dois lui apporter une réponse écrite avant la fin du mois. Pouvez-vous me les transmettre ?\nLucas Sanchez, expert-comptable"
+    "content": "Dans le cadre de notre accompagnement annuel, mon associé souhaite connaître précisément la liste des livrables attendus en fin de mission. Il doit valider le budget auprès de notre comité, et je dois lui apporter une réponse écrite avant la fin du mois. Pouvez-vous me les transmettre ?\nLucas Sanchez, expert-comptable"
    },
    {
     "sender": "support",
@@ -8889,7 +8889,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous avons fait le point hier avec la direction financière sur l'atelier de cadrage de l'accompagnement À l'aise IA Bronze, commande {order_number}. Le constat est simple : sur les 24 jours prévus, nous n'avons toujours pas de liste validée des cas d'usage à traiter en priorité. Lors de la dernière séance, votre consultant a présenté trois pistes (rapprochement bancaire automatisé, pré-analyse des factures fournisseurs, prévision de trésorerie) sans nous demander de les hiérarchiser. Résultat, Hugo, en comptabilité fournisseurs, a travaillé trois semaines sur la deuxième piste pour rien, alors que la trésorerie est prioritaire pour le comité du mois prochain.\n\nJe souhaite que le choix soit formalisé par écrit avant la prochaine journée d'intervention, avec un critère de priorisation (gain estimé, risque, données disponibles). Merci de me dire qui valide ce document de votre côté et dans quel délai vous pouvez me l'envoyer.\n\nCordialement,\nGilles Fournel\nContrôleur de gestion\nSociété Lyonnaise de Participations"
+    "content": "Bonjour,\n\nNous avons fait le point hier avec la direction financière sur l'atelier de cadrage de l'accompagnement À l'aise IA Bronze, commande {order_number}. Le constat est simple : depuis le début de l'accompagnement, nous n'avons toujours pas de liste validée des cas d'usage à traiter en priorité. Lors de la dernière séance, votre consultant a présenté trois pistes (rapprochement bancaire automatisé, pré-analyse des factures fournisseurs, prévision de trésorerie) sans nous demander de les hiérarchiser. Résultat, Hugo, en comptabilité fournisseurs, a travaillé trois semaines sur la deuxième piste pour rien, alors que la trésorerie est prioritaire pour le comité du mois prochain.\n\nJe souhaite que le choix soit formalisé par écrit avant la prochaine journée d'intervention, avec un critère de priorisation (gain estimé, risque, données disponibles). Merci de me dire qui valide ce document de votre côté et dans quel délai vous pouvez me l'envoyer.\n\nCordialement,\nGilles Fournel\nContrôleur de gestion\nSociété Lyonnaise de Participations"
    },
    {
     "sender": "support",
@@ -9546,7 +9546,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Je voulais vous remercier pour l'accompagnement À l'aise IA Bronze ({order_number}). Douze jours, c'était le bon rythme : l'équipe utilise l'IA tous les jours maintenant, pour les comptes rendus de réunion comme pour le tri des demandes de raccordement. Le consultant s'est adapté à nos pratiques sans jamais nous imposer un outil. Bravo à lui.\nLéa Deschamps, cofondatrice et directrice générale, GreenGrid Energy"
+    "content": "Je voulais vous remercier pour l'accompagnement À l'aise IA Bronze ({order_number}). Un jour par semaine, c'était le bon rythme : l'équipe utilise l'IA tous les jours maintenant, pour les comptes rendus de réunion comme pour le tri des demandes de raccordement. Le consultant s'est adapté à nos pratiques sans jamais nous imposer un outil. Bravo à lui.\nLéa Deschamps, cofondatrice et directrice générale, GreenGrid Energy"
    },
    {
     "sender": "support",
@@ -9844,15 +9844,15 @@
   ]
  },
  "T0721": {
-  "subject": "Journées 3 et 4 en distanciel ?",
+  "subject": "Deux journées en distanciel ?",
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, notre site de Lyon est fermé pour travaux la semaine des journées 3 et 4 de la mission. Est-il possible de passer ces deux jours en distanciel ? Je ne veux pas casser le rythme de l'équipe, mais le consultant doit pouvoir consulter les dossiers en salle et notre réseau de visio est limité côté client. Dites-moi si cela modifie le planning ou le montant de la commande.\n\nMerci,\nG. Fournel"
+    "content": "Bonjour, notre site de Lyon est fermé pour travaux pendant les deux prochaines semaines d'intervention. Est-il possible de passer ces deux journées en distanciel ? Je ne veux pas casser le rythme de l'équipe, mais le consultant doit pouvoir consulter les dossiers en salle et notre réseau de visio est limité côté client. Dites-moi si cela modifie le planning ou le montant de la commande.\n\nMerci,\nG. Fournel"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Fournel,\n\nLa journée 3 peut basculer en distanciel sans changement de tarif, le nombre de jours reste identique. Pour la journée 4, le consultant viendra en salle si le site rouvre à temps, sinon elle passera aussi en distanciel.\n\nLe planning est mis à jour et vous recevrez l'invitation pour la journée 3 d'ici la fin de la semaine.\n\nPauline"
+    "content": "Bonjour Monsieur Fournel,\n\nLa première journée peut basculer en distanciel sans changement de tarif, le nombre de jours reste identique. Pour la seconde, le consultant viendra en salle si le site rouvre à temps, sinon elle passera aussi en distanciel.\n\nLe planning est mis à jour et vous recevrez l'invitation pour la première journée d'ici la fin de la semaine.\n\nPauline"
    }
   ]
  },
@@ -10318,11 +10318,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, la facture de ce mois fait apparaître vingt-quatre jours pour l'accompagnement Gold. Pouvez-vous me détailler les journées par date et par consultant ? J'en ai besoin pour notre contrôle interne. Merci\n\nSébastien Varin\nResponsable qualité, Varin Courtage"
+    "content": "Bonjour, la facture de ce mois fait apparaître l'accompagnement Gold sur l'année entière. Pouvez-vous me détailler les journées par date et par consultant ? J'en ai besoin pour notre contrôle interne. Merci\n\nSébastien Varin\nResponsable qualité, Varin Courtage"
    },
    {
     "sender": "support",
-    "content": "Bonjour Sébastien,\n\nVous trouverez ci-joint le relevé détaillé avec les dates d'intervention et le nom du consultant pour chaque journée. La facture porte sur l'enveloppe complète, soit vingt-quatre jours, et le relevé montre les neuf journées déjà réalisées. Si votre contrôle interne demande un export particulier, dites-moi le format et je vous l'envoie.\n\nSébastien Marchetti"
+    "content": "Bonjour Sébastien,\n\nVous trouverez ci-joint le relevé détaillé avec les dates d'intervention et le nom du consultant pour chaque journée. La facture porte sur l'engagement annuel, et le relevé montre les neuf journées déjà réalisées. Si votre contrôle interne demande un export particulier, dites-moi le format et je vous l'envoie.\n\nSébastien Marchetti"
    }
   ]
  },
@@ -10664,7 +10664,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Mahieu,\n\nLe passage en distanciel est possible pour ces trois journées, sans changement de tarif : la facturation reste à la journée. Le consultant ne change pas, nous avons vérifié son poste et ses outils de visio. Je vous adresse la confirmation écrite à transmettre à votre direction.\n\nSébastien Marchetti"
+    "content": "Bonjour Madame Mahieu,\n\nLe passage en distanciel est possible pour ces trois journées, sans changement de tarif : l'engagement annuel reste le même. Le consultant ne change pas, nous avons vérifié son poste et ses outils de visio. Je vous adresse la confirmation écrite à transmettre à votre direction.\n\nSébastien Marchetti"
    }
   ]
  },
@@ -10777,7 +10777,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Hello, super retour sur les 16 jours, l'équipe adore. Est-ce qu'on peut prolonger l'accompagnement de deux ou trois semaines pour finir le chantier sur la logistique ? Le plus simple pour moi serait une journée par semaine. Dis-moi ce que tu peux faire. Merci ! Ugo"
+    "content": "Hello, super retour sur l'accompagnement, l'équipe adore. Est-ce qu'on peut prolonger l'accompagnement de deux ou trois semaines pour finir le chantier sur la logistique ? Le plus simple pour moi serait une journée par semaine. Dis-moi ce que tu peux faire. Merci ! Ugo"
    },
    {
     "sender": "support",
@@ -10833,7 +10833,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Pagès, vous trouverez ci-joint nos conditions générales de vente. Pour le conseil, la facturation se fait à la journée avec un paiement à trente jours à réception de facture, sans acompte pour les montants inférieurs à 5 000 euros HT. Les abonnements annuels sont facturés à la souscription. Si votre comptabilité a besoin d'un RIB ou d'un bon de commande spécifique, dites-le-nous. Aurélie Gauthier, Service client LutecIA Consulting"
+    "content": "Bonjour Madame Pagès, vous trouverez ci-joint nos conditions générales de vente. Pour le conseil, les accompagnements annuels sont facturés à la souscription, avec un paiement à trente jours à réception de facture, sans acompte pour les montants inférieurs à 5 000 euros HT. Les abonnements annuels suivent la même règle. Si votre comptabilité a besoin d'un RIB ou d'un bon de commande spécifique, dites-le-nous. Aurélie Gauthier, Service client LutecIA Consulting"
    }
   ]
  },
@@ -10980,7 +10980,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je crois qu'on a passé la même commande deux fois pour À l'aise IA Gold (40 jours). Une a été saisie par Thibault de notre service RH et l'autre par moi, avec les mêmes dates et le même périmètre. Est-ce que la deuxième est facturée ? Si oui peut-on annuler celle qui est en double sans frais ? Et est-ce que le consultant prévu est bien le même sur les deux, ou il y en a deux différents ? Il faut que je réponde à la direction avant vendredi, merci d'avance.\nNathalie Antoine, DRH"
+    "content": "Bonjour, je crois qu'on a passé la même commande deux fois pour À l'aise IA Gold. Une a été saisie par Thibault de notre service RH et l'autre par moi, avec les mêmes dates et le même périmètre. Est-ce que la deuxième est facturée ? Si oui peut-on annuler celle qui est en double sans frais ? Et est-ce que le consultant prévu est bien le même sur les deux, ou il y en a deux différents ? Il faut que je réponde à la direction avant vendredi, merci d'avance.\nNathalie Antoine, DRH"
    },
    {
     "sender": "support",
@@ -11317,7 +11317,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Nuno, c'est possible pour deux journées sur les quarante, à condition de garder en présentiel les ateliers de terrain qui impliquent les lignes. Je vous propose de basculer en distanciel les journées de restitution et de cadrage, plus faciles à faire à distance. Dites-moi lesquelles vous préférez et je fais valider le planning par le consultant.\nAurélie Gauthier"
+    "content": "Bonjour Nuno, c'est possible pour deux journées sur l'ensemble de l'accompagnement annuel, à condition de garder en présentiel les ateliers de terrain qui impliquent les lignes. Je vous propose de basculer en distanciel les journées de restitution et de cadrage, plus faciles à faire à distance. Dites-moi lesquelles vous préférez et je fais valider le planning par le consultant.\nAurélie Gauthier"
    }
   ]
  },
@@ -11524,7 +11524,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, on a validé la mauvaise offre sur le devis, on voulait du Bronze et pas du Gold sur 24 jours. Pouvez-vous annuler la commande {order_number} svp ? Je suis sur le téléphone là, désolée pour la mise en forme. Céline Lacaze"
+    "content": "Bonjour, on a validé la mauvaise offre sur le devis, on voulait du Bronze et pas du Gold sur l'année. Pouvez-vous annuler la commande {order_number} svp ? Je suis sur le téléphone là, désolée pour la mise en forme. Céline Lacaze"
    },
    {
     "sender": "support",
@@ -11679,7 +11679,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je reviens vers vous pour le dossier de financement OPCO, qui doit partir avant la fin du mois. On nous demande l'attestation Qualiopi de votre organisme, et le certificat présent sur votre site me semble arriver à échéance bientôt. Pouvez-vous me renvoyer le certificat à jour avec le numéro et l'organisme certificateur ? Il me faut aussi la liste des formations concernées : le niveau 1, et les 6 jours de Bronze pour nos équipes de Saint-Quentin et d'Amiens. Notre responsable financement, Julien, veut savoir si la certification couvre bien l'accompagnement Bronze, parce que ce n'est pas une formation au sens strict. Merci de me répondre vite, le dossier part bientôt. Ingrid Ruiz, responsable formation, Transports Mérigot"
+    "content": "Bonjour, je reviens vers vous pour le dossier de financement OPCO, qui doit partir avant la fin du mois. On nous demande l'attestation Qualiopi de votre organisme, et le certificat présent sur votre site me semble arriver à échéance bientôt. Pouvez-vous me renvoyer le certificat à jour avec le numéro et l'organisme certificateur ? Il me faut aussi la liste des formations concernées : le niveau 1, et l'accompagnement Bronze pour nos équipes de Saint-Quentin et d'Amiens. Notre responsable financement, Julien, veut savoir si la certification couvre bien l'accompagnement Bronze, parce que ce n'est pas une formation au sens strict. Merci de me répondre vite, le dossier part bientôt. Ingrid Ruiz, responsable formation, Transports Mérigot"
    },
    {
     "sender": "support",
@@ -11700,7 +11700,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Je reviens sur l'accompagnement Platinium ({order_number}). Il était prévu sur trente-deux jours. Nous en avons eu vingt-huit. Le consultant a pris deux semaines de congés sans prévenir personne. Je demande une prolongation de quelques semaines, sans facturation. Mon directeur veut une réponse écrite. Si ce n'est pas le cas, je demande à votre direction de reprendre le dossier.\nFranck Antoniazzi, responsable qualité"
+    "content": "Je reviens sur l'accompagnement Platinium ({order_number}). Il était prévu à raison de quatre jours par semaine sur l'année. Le consultant a pris deux semaines de congés sans prévenir personne. Je demande une prolongation de quelques semaines, sans facturation. Mon directeur veut une réponse écrite. Si ce n'est pas le cas, je demande à votre direction de reprendre le dossier.\nFranck Antoniazzi, responsable qualité"
    },
    {
     "sender": "support",
@@ -11739,7 +11739,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, depuis le début du mois nos consultants ne peuvent pas entrer dans le bâtiment de production avec le badge visiteur, il faut repasser à l'accueil à chaque fois. Théo, le consultant qui intervient avec nous, attend à chaque fois une vingtaine de minutes. Pouvez-vous regarder ce qui est prévu pour lui, on a trois journées la semaine prochaine et on ne voudrait pas perdre du temps à l'accueil. Merci. Rachid Benali, DRH"
+    "content": "Bonjour, depuis le début du mois nos consultants ne peuvent pas entrer dans le bâtiment de production avec le badge visiteur, il faut repasser à l'accueil à chaque fois. Théo, le consultant qui intervient avec nous, attend à chaque fois une vingtaine de minutes. Pouvez-vous regarder ce qui est prévu pour lui, on a deux journées la semaine prochaine et on ne voudrait pas perdre du temps à l'accueil. Merci. Rachid Benali, DRH"
    },
    {
     "sender": "support",
@@ -12313,11 +12313,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, on doit passer de dix à quatorze personnes sur l'accompagnement, les managers de l'entrepôt de Hyères veulent participer eux aussi. Ça coûte combien, et ça tient dans les huit jours ? Il faut une réponse vite, la liste part avec la direction ce soir.\nMehdi"
+    "content": "Bonjour, on doit passer de dix à quatorze personnes sur l'accompagnement, les managers de l'entrepôt de Hyères veulent participer eux aussi. Ça coûte combien, et ça tient dans le planning hebdomadaire ? Il faut une réponse vite, la liste part avec la direction ce soir.\nMehdi"
    },
    {
     "sender": "support",
-    "content": "Bonjour Mehdi, au-delà de dix personnes il faut passer par un avenant, je ne peux pas l'ajouter directement sur la commande. Je vous envoie le devis complémentaire ce soir. Les huit jours peuvent rester les mêmes si le consultant absorbe les quatre participants en plus, je vous confirme la faisabilité d'ici demain matin.\nAurélie Gauthier"
+    "content": "Bonjour Mehdi, au-delà de dix personnes il faut passer par un avenant, je ne peux pas l'ajouter directement sur la commande. Je vous envoie le devis complémentaire ce soir. Le planning hebdomadaire peut rester le même si le consultant absorbe les quatre participants en plus, je vous confirme la faisabilité d'ici demain matin.\nAurélie Gauthier"
    }
   ]
  },
@@ -12639,7 +12639,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Le consultant de lundi a attendu quarante minutes à l'accueil. Personne n'était prévenu. Pas de badge, il a dû être escorté jusqu'à la salle. Pour une prestation à 10 760 euros HT ce n'est pas acceptable.\n\nQui était censé gérer l'accueil ? Je veux une explication écrite et la garantie que ça ne se reproduira pas pour les deux journées restantes.\n\nFlorian Hernandez"
+    "content": "Le consultant de lundi a attendu quarante minutes à l'accueil. Personne n'était prévenu. Pas de badge, il a dû être escorté jusqu'à la salle. Pour une prestation à 2 760 euros HT ce n'est pas acceptable.\n\nQui était censé gérer l'accueil ? Je veux une explication écrite et la garantie que ça ne se reproduira pas pour les deux journées restantes.\n\nFlorian Hernandez"
    },
    {
     "sender": "support",
@@ -13610,7 +13610,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, la session de la semaine dernière était très théorique. Nous sommes avocats, on attendait des cas concrets : rédaction de conclusions, analyse de contrats, recherche juridique. On a surtout vu des démonstrations de génération d'images. Je note que le programme mentionnait bien le droit dans son intitulé, ce qui m'avait fait espérer mieux. Pour 1 600 euros HT, c'est juste décevant. Vous avez un programme adapté aux professions juridiques ou pas ?\n\nLéa Stelly"
+    "content": "Bonjour, la session de la semaine dernière était très théorique. Nous sommes avocats, on attendait des cas concrets : rédaction de conclusions, analyse de contrats, recherche juridique. On a surtout vu des démonstrations de génération d'images. Je note que le programme mentionnait bien le droit dans son intitulé, ce qui m'avait fait espérer mieux. Pour 1 888 euros HT, c'est juste décevant. Vous avez un programme adapté aux professions juridiques ou pas ?\n\nLéa Stelly"
    },
    {
     "sender": "support",
@@ -13636,11 +13636,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nPourriez-vous nous transmettre le planning des prochaines journées d'intervention du consultant ? Nous avons un comité de suivi et je dois présenter les dates avant. Il reste combien de journées sur les huit initiales ?\n\nStéphane Dedieu\nDirecteur des opérations"
+    "content": "Bonjour,\n\nPourriez-vous nous transmettre le planning des prochaines journées d'intervention du consultant ? Nous avons un comité de suivi et je dois présenter les dates avant. Il reste combien de semaines sur l'année ?\n\nStéphane Dedieu\nDirecteur des opérations"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Dedieu,\n\nIl reste cinq journées sur les huit. Le planning proposé : deux journées la semaine prochaine, une le mois suivant et les deux dernières en fin de trimestre. Je vous envoie le détail avec les créneaux du consultant par mail, pour votre comité. Dites-moi si cela ne colle pas avec vos échéances.\n\nKarim Bensaïd"
+    "content": "Bonjour Monsieur Dedieu,\n\nIl reste cinq semaines sur les quarante-cinq. Le planning proposé : une journée par semaine à partir de la semaine prochaine, avec des créneaux fixes pour le consultant. Je vous envoie le détail avec les créneaux du consultant par mail, pour votre comité. Dites-moi si cela ne colle pas avec vos échéances.\n\nKarim Bensaïd"
    }
   ]
  },
@@ -13675,7 +13675,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Dans le cadre de l'accompagnement Bronze de 20 jours, nous souhaitons demander un changement de consultant. Marc intervient bien sur la gouvernance IA, mais nous avons surtout besoin de quelqu'un qui connaisse la gestion de la sinistralité et les règles de tarification. Sur les 20 jours, 6 sont déjà consommés. Quelles sont les options et les délais ?\n\nB. Lacombe"
+    "content": "Dans le cadre de l'accompagnement Bronze annuel, nous souhaitons demander un changement de consultant. Marc intervient bien sur la gouvernance IA, mais nous avons surtout besoin de quelqu'un qui connaisse la gestion de la sinistralité et les règles de tarification. Nous en sommes à six semaines d'accompagnement sur l'année. Quelles sont les options et les délais ?\n\nB. Lacombe"
    },
    {
     "sender": "support",
@@ -13800,11 +13800,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nL'accompagnement de la commande {order_number} a donné de très bons résultats, l'équipe en redemande. Serait-il possible de le prolonger de quelques semaines, environ six jours de consultant en Platinium, pour finir le volet automatisation des rapprochements bancaires avant la fin du mois ? Mon associé est d'accord, il reste à valider le budget de mon côté.\n\nAbdoulaye Ndiaye\nExpert-comptable, Ndiaye & Co"
+    "content": "Bonjour,\n\nL'accompagnement de la commande {order_number} a donné de très bons résultats, l'équipe en redemande. Serait-il possible de le prolonger de quelques semaines, environ deux semaines de consultant en Platinium, pour finir le volet automatisation des rapprochements bancaires avant la fin du mois ? Mon associé est d'accord, il reste à valider le budget de mon côté.\n\nAbdoulaye Ndiaye\nExpert-comptable, Ndiaye & Co"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Ndiaye,\n\nBonne nouvelle pour l'équipe. Le devis de prolongation de six jours en Platinium est joint, à utiliser sur les deux prochaines semaines avec le même consultant. Je confirme la planification pour lundi : il reprendra vos dossiers exactement là où ils étaient.\n\nBelle journée,\nPauline"
+    "content": "Bonjour Monsieur Ndiaye,\n\nBonne nouvelle pour l'équipe. Le devis de prolongation de deux semaines en Platinium est joint, à utiliser sur les deux prochaines semaines avec le même consultant. Je confirme la planification pour lundi : il reprendra vos dossiers exactement là où ils étaient.\n\nBelle journée,\nPauline"
    }
   ]
  },
@@ -14136,7 +14136,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Rolin,\n\nVotre abonnement inclut vingt sièges, dont huit sont utilisés. Il vous manque donc quatre sièges pour les douze comptes, ce que je peux préparer pour validation. Pour le cloisonnement, Absolutelegix permet de créer deux espaces de travail distincts, je vous envoie la procédure directement à votre DPO. Dites-moi si vous voulez que je crée les comptes en attente.\n\nCéline Aubertin"
+    "content": "Bonjour Monsieur Rolin,\n\nVotre commande comprend trois sièges, deux pour Absolutelegix et un pour Veillautomatix. Pour les douze comptes, il faudra ajouter des sièges, ce que je peux préparer pour validation. Pour le cloisonnement, Absolutelegix permet de créer deux espaces de travail distincts, je vous envoie la procédure directement à votre DPO. Dites-moi si vous voulez que je crée les comptes en attente.\n\nCéline Aubertin"
    }
   ]
  },
@@ -14343,11 +14343,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe me permets de revenir vers vous suite au coup de fil de notre DG hier : il nous a dit que la journée d'intervention de jeudi serait décalée, mais je n'ai rien reçu par écrit et l'équipe atelier a déjà bloqué le créneau de la ligne 2 pour l'audit de contrôle. Pouvez-vous me confirmer que c'est bien acté ? Si oui, le nouveau jour convient-il côté consultant ? Il faudrait aussi savoir si la facture va changer, ou si la journée reportée reste comprise dans les 4 jours du Bronze, parce que la validation finale passe par Mme Lemaire au service financier et elle va me poser la question.\nEst-ce qu'on peut garder les supports préparés pour la première session, ou faut-il les renvoyer ?\n\nMerci d'avance, et désolée si je mélange un peu tout, on a beaucoup de choses en ce moment.\n\nCarole Desmaret\nResponsable qualité, Argilières du Berry"
+    "content": "Bonjour,\n\nJe me permets de revenir vers vous suite au coup de fil de notre DG hier : il nous a dit que la journée d'intervention de jeudi serait décalée, mais je n'ai rien reçu par écrit et l'équipe atelier a déjà bloqué le créneau de la ligne 2 pour l'audit de contrôle. Pouvez-vous me confirmer que c'est bien acté ? Si oui, le nouveau jour convient-il côté consultant ? Il faudrait aussi savoir si la facture va changer, ou si la journée reportée reste comprise dans l'accompagnement Bronze, parce que la validation finale passe par Mme Lemaire au service financier et elle va me poser la question.\nEst-ce qu'on peut garder les supports préparés pour la première session, ou faut-il les renvoyer ?\n\nMerci d'avance, et désolée si je mélange un peu tout, on a beaucoup de choses en ce moment.\n\nCarole Desmaret\nResponsable qualité, Argilières du Berry"
    },
    {
     "sender": "support",
-    "content": "Bonjour Carole,\n\nLa journée est bien décalée, et je m'excuse de ne pas vous l'avoir confirmée par écrit plus tôt. Je propose le lundi de la semaine suivante, même horaire, 9h-17h, avec le même consultant sur site.\n\nPour la facturation, rien ne change : la journée reportée reste dans les 4 jours du Bronze et la facture {order_number} ne bouge pas. Vous pouvez le dire à Mme Lemaire, et si elle veut le détail je peux le lui envoyer directement.\n\nGardez les supports, ils serviront lundi, inutile de les renvoyer.\n\nJe mets l'invitation à jour pour ce lundi, vous la recevez dans la journée.\n\nYohann Le Bihan\nService client LutecIA Consulting"
+    "content": "Bonjour Carole,\n\nLa journée est bien décalée, et je m'excuse de ne pas vous l'avoir confirmée par écrit plus tôt. Je propose le lundi de la semaine suivante, même horaire, 9h-17h, avec le même consultant sur site.\n\nPour la facturation, rien ne change : la journée reportée reste dans l'accompagnement Bronze annuel et la facture {order_number} ne bouge pas. Vous pouvez le dire à Mme Lemaire, et si elle veut le détail je peux le lui envoyer directement.\n\nGardez les supports, ils serviront lundi, inutile de les renvoyer.\n\nJe mets l'invitation à jour pour ce lundi, vous la recevez dans la journée.\n\nYohann Le Bihan\nService client LutecIA Consulting"
    }
   ]
  },
@@ -14472,11 +14472,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe vous écris au sujet du compte rendu de la dernière journée sur site. Nous ne l'avons pas reçu, ni dans ma boîte ni dans celle de notre responsable atelier. Le consultant avait dit qu'il l'enverrait le jour même, et notre directeur de production demande où on en est avant la réunion de planning de la semaine prochaine. Il me faut au minimum la liste des actions retenues et les points bloquants pour les lignes de Charolles.\n\nJe précise aussi que le volet sur mesure de quinze jours n'est pas clair pour nous : démarre-t-il après les huit jours Bronze, ou en parallèle ? Et qui fait le lien en dehors des journées sur site ? Je préfère savoir maintenant.\n\nMerci,\nRémi Escudier\nResponsable qualité, Sablières du Charolais"
+    "content": "Bonjour,\n\nJe vous écris au sujet du compte rendu de la dernière journée sur site. Nous ne l'avons pas reçu, ni dans ma boîte ni dans celle de notre responsable atelier. Le consultant avait dit qu'il l'enverrait le jour même, et notre directeur de production demande où on en est avant la réunion de planning de la semaine prochaine. Il me faut au minimum la liste des actions retenues et les points bloquants pour les lignes de Charolles.\n\nJe précise aussi que le volet sur mesure de quinze jours n'est pas clair pour nous : démarre-t-il après l'accompagnement Bronze, ou en parallèle ? Et qui fait le lien en dehors des journées sur site ? Je préfère savoir maintenant.\n\nMerci,\nRémi Escudier\nResponsable qualité, Sablières du Charolais"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Escudier,\n\nNous avons retrouvé le problème : le compte rendu est parti à une ancienne adresse de votre équipe. Je vous le renvoie en pièce jointe, ainsi qu'à votre responsable atelier. Il comprend les actions retenues et les points bloquants des lignes de Charolles.\n\nLe volet sur mesure démarre après les huit jours Bronze, et non en parallèle, pour que vos équipes ne soient pas sollicitées deux fois. Le point de contact en dehors des journées sur site est Mathilde Roux-Ferrand, elle vous recontactera la semaine prochaine.\n\nAurélie Gauthier\nService client LutecIA Consulting"
+    "content": "Bonjour Monsieur Escudier,\n\nNous avons retrouvé le problème : le compte rendu est parti à une ancienne adresse de votre équipe. Je vous le renvoie en pièce jointe, ainsi qu'à votre responsable atelier. Il comprend les actions retenues et les points bloquants des lignes de Charolles.\n\nLe volet sur mesure démarre après l'accompagnement Bronze, et non en parallèle, pour que vos équipes ne soient pas sollicitées deux fois. Le point de contact en dehors des journées sur site est Mathilde Roux-Ferrand, elle vous recontactera la semaine prochaine.\n\nAurélie Gauthier\nService client LutecIA Consulting"
    }
   ]
  },
@@ -14739,11 +14739,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je voudrais caler le planning des vingt jours Gold avant la fin du mois, nos associés veulent voir les dates pour la rentrée de l'équipe. Pouvez-vous me proposer un calendrier ?\n\nMerci\nVincent Dehaene"
+    "content": "Bonjour, je voudrais caler le planning de l'accompagnement Gold avant la fin du mois, nos associés veulent voir les dates pour la rentrée de l'équipe. Pouvez-vous me proposer un calendrier ?\n\nMerci\nVincent Dehaene"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Dehaene,\n\nJe vous envoie demain matin un calendrier proposé sur les vingt jours, avec les journées sur site et les jours de travail à distance. Il pourra être ajusté selon vos contraintes.\n\nCéline Aubertin"
+    "content": "Bonjour Monsieur Dehaene,\n\nJe vous envoie demain matin un calendrier proposé pour les prochaines semaines, avec les journées sur site et les jours de travail à distance. Il pourra être ajusté selon vos contraintes.\n\nCéline Aubertin"
    }
   ]
  },
@@ -15163,7 +15163,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je reprends le planning de nos prochaines journées d'intervention avec le consultant. Il nous reste quatre journées à planifier sur les huit prévues au contrat. Les deux premières doivent se tenir sur notre site de Bastia, le reste au siège d'Ajaccio, où il y a une salle équipée pour la visio. Il faut tenir compte de notre comité de pilotage, qui se réunit toujours le premier jeudi du mois. Pour les équipes de production, la disponibilité se limite au matin à cause des rotations, donc il faudra prévoir des créneaux du matin. Pourriez-vous me faire une proposition de planning sur les trois prochaines semaines, et me dire si les journées peuvent être coupées en deux demi-journées ? Notre directeur des opérations, Benjamin, souhaite aussi assister à la restitution de la première journée. Merci d'avance pour votre retour. Dominique Lucchesi, responsable conformité, SOFIDIS"
+    "content": "Bonjour, je reprends le planning de nos prochaines journées d'intervention avec le consultant. Il nous reste quatre journées à planifier d'ici la fin du trimestre. Les deux premières doivent se tenir sur notre site de Bastia, le reste au siège d'Ajaccio, où il y a une salle équipée pour la visio. Il faut tenir compte de notre comité de pilotage, qui se réunit toujours le premier jeudi du mois. Pour les équipes de production, la disponibilité se limite au matin à cause des rotations, donc il faudra prévoir des créneaux du matin. Pourriez-vous me faire une proposition de planning sur les trois prochaines semaines, et me dire si les journées peuvent être coupées en deux demi-journées ? Notre directeur des opérations, Benjamin, souhaite aussi assister à la restitution de la première journée. Merci d'avance pour votre retour. Dominique Lucchesi, responsable conformité, SOFIDIS"
    },
    {
     "sender": "support",
@@ -15206,7 +15206,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous passons un audit ISO 27001 à la fin du mois et l'auditeur demande les preuves des prestations réalisées avec LutecIA, dans le cadre de notre gestion des fournisseurs : contrat signé, bons de commande, livrables, feuilles de présence aux sessions, et une attestation sur les personnes ayant accès à nos données. Notre commande est la {order_number} (accompagnement Bronze 6 jours). Pouvez-vous nous fournir ces pièces et nous dire lesquelles manquent ? Nous avons une dizaine de jours pour les déposer sur leur portail.\n\nMerci,\nMinh Nguyen, DSI, Traitements de Surface Lorrains"
+    "content": "Bonjour,\n\nNous passons un audit ISO 27001 à la fin du mois et l'auditeur demande les preuves des prestations réalisées avec LutecIA, dans le cadre de notre gestion des fournisseurs : contrat signé, bons de commande, livrables, feuilles de présence aux sessions, et une attestation sur les personnes ayant accès à nos données. Notre commande est la {order_number} (accompagnement Bronze annuel). Pouvez-vous nous fournir ces pièces et nous dire lesquelles manquent ? Nous avons une dizaine de jours pour les déposer sur leur portail.\n\nMerci,\nMinh Nguyen, DSI, Traitements de Surface Lorrains"
    },
    {
     "sender": "support",
@@ -15327,7 +15327,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Je vous écris car le consultant qui intervient chez nous depuis le début du printemps ne s'accorde pas avec notre équipe. Les ateliers ont manqué de préparation la dernière fois, il n'a pas tenu compte des contraintes de nos dossiers clients et il a dû reprendre trois fois les mêmes slides devant mon équipe. Je ne remets pas en cause sa compétence mais la relation ne fonctionne pas. Pouvez-vous me proposer un autre consultant pour les dix jours restants ? Nous devons préparer le calendrier du trimestre suivant, il me faut une réponse rapide. Lan Tran"
+    "content": "Je vous écris car le consultant qui intervient chez nous depuis le début du printemps ne s'accorde pas avec notre équipe. Les ateliers ont manqué de préparation la dernière fois, il n'a pas tenu compte des contraintes de nos dossiers clients et il a dû reprendre trois fois les mêmes slides devant mon équipe. Je ne remets pas en cause sa compétence mais la relation ne fonctionne pas. Pouvez-vous me proposer un autre consultant pour le reste de l'accompagnement annuel ? Nous devons préparer le calendrier du trimestre suivant, il me faut une réponse rapide. Lan Tran"
    },
    {
     "sender": "support",
@@ -15626,11 +15626,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "bonjour,\nje me permets de revenir vers vous au sujet de l'accompagnement bronze (8 jours) qu'on a terminé le mois dernier. Le conseil d'administration de l'école a demandé qu'on réduise le nombre de jours en présentiel, pour des raisons de budget déplacements et parce que plusieurs enseignants ne sont sur site que 2 jours par semaine. est ce qu'il est possible de passer 3 des journées restantes en visio ? j'ai vu qu'il y avait une clause sur les prestations à distance dans la proposition mais je retrouve plus le détail, et je n'ai pas le temps de relire tout le contrat avant jeudi (réunion avec mon DGA). merci de me dire vite si c'est faisable\nJulie Morvan\nEnvoyé de mon iPhone"
+    "content": "bonjour,\nje me permets de revenir vers vous au sujet de l'accompagnement bronze annuel qu'on a terminé le mois dernier. Le conseil d'administration de l'école a demandé qu'on réduise le nombre de jours en présentiel, pour des raisons de budget déplacements et parce que plusieurs enseignants ne sont sur site que 2 jours par semaine. est ce qu'il est possible de passer 3 journées en visio ? j'ai vu qu'il y avait une clause sur les prestations à distance dans la proposition mais je retrouve plus le détail, et je n'ai pas le temps de relire tout le contrat avant jeudi (réunion avec mon DGA). merci de me dire vite si c'est faisable\nJulie Morvan\nEnvoyé de mon iPhone"
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Morvan,\n\nOui, c'est possible : les journées 6 et 7 peuvent passer en distanciel sans changer le tarif. La clause se trouve à l'article 4 de votre convention, elle permet le distanciel tant qu'on prévient cinq jours ouvrés avant. Je vous ai mis les liens de visio dans le dossier partagé.\n\nPour la troisième journée, votre DGA doit valider, car elle comporte un atelier pratique sur les outils. Si vous voulez, je peux lui écrire directement avec les éléments.\n\nBonne fin de semaine,\nMathilde Roux-Ferrand\nService client LutecIA Consulting"
+    "content": "Bonjour Madame Morvan,\n\nOui, c'est possible : deux journées peuvent passer en distanciel sans changer le tarif. La clause se trouve à l'article 4 de votre convention, elle permet le distanciel tant qu'on prévient cinq jours ouvrés avant. Je vous ai mis les liens de visio dans le dossier partagé.\n\nPour la troisième journée, votre DGA doit valider, car elle comporte un atelier pratique sur les outils. Si vous voulez, je peux lui écrire directement avec les éléments.\n\nBonne fin de semaine,\nMathilde Roux-Ferrand\nService client LutecIA Consulting"
    }
   ]
  },
@@ -15916,15 +15916,15 @@
   ]
  },
  "T1165": {
-  "subject": "Ajout de jours sur le devis",
+  "subject": "Ajout de semaines sur le devis",
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous souhaitons ajouter quatre jours à notre mission Platinium. Mon équipe avait compris que les jours seraient facturés au tarif de la grille, or le dernier devis mentionne la prestation sur mesure. Je veux être sûre de ce qui est facturé avant de signer quoi que ce soit, il y a déjà eu une erreur sur le précédent devis.\n\nAlice Descamps"
+    "content": "Bonjour,\n\nNous souhaitons ajouter quatre semaines à notre mission Platinium. Mon équipe avait compris que les semaines seraient facturées au tarif de la grille, or le dernier devis mentionne la prestation sur mesure. Je veux être sûre de ce qui est facturé avant de signer quoi que ce soit, il y a déjà eu une erreur sur le précédent devis.\n\nAlice Descamps"
    },
    {
     "sender": "support",
-    "content": "Bonjour Alice,\n\nVous avez raison de vérifier, et l'erreur vient de notre côté : le devis mélangeait deux lignes. Je vous envoie un devis rectifié pour les quatre jours Platinium, au tarif de la grille, sans la prestation sur mesure.\n\nSi le devis vous convient, il suffit de nous le renvoyer signé. Je vous prie d'excuser la confusion.\n\nSébastien Marchetti\nService client LutecIA Consulting"
+    "content": "Bonjour Alice,\n\nVous avez raison de vérifier, et l'erreur vient de notre côté : le devis mélangeait deux lignes. Je vous envoie un devis rectifié pour les quatre semaines Platinium, au tarif de la grille, sans la prestation sur mesure.\n\nSi le devis vous convient, il suffit de nous le renvoyer signé. Je vous prie d'excuser la confusion.\n\nSébastien Marchetti\nService client LutecIA Consulting"
    }
   ]
  },
@@ -16308,11 +16308,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nDans le cadre de la montée en compétence de notre équipe technique, nous envisageons de financer les deux formations que nous avons commandées (formation Transformation IA niveau 1 en deux sessions et l'accompagnement À l'aise IA Bronze sur huit jours) via notre OPCO. Notre DRH m'a demandé de préparer le dossier avant le comité de validation de fin de mois, mais je ne sais pas exactement quelles pièces votre organisme doit nous fournir et lesquelles nous devons transmettre nous-mêmes. Pouvez-vous me détailler la procédure, les délais de dépôt et le format attendu ? Nous avons déjà eu un refus l'an dernier pour un dossier incomplet, je souhaite éviter que cela se reproduise.\n\nMerci par avance pour votre retour,\n\nGilles Antunes\nResponsable SI\nArdelia Web SASU, Montpellier"
+    "content": "Bonjour,\n\nDans le cadre de la montée en compétence de notre équipe technique, nous envisageons de financer les deux formations que nous avons commandées (formation Transformation IA niveau 1 en deux sessions et l'accompagnement À l'aise IA Bronze annuel) via notre OPCO. Notre DRH m'a demandé de préparer le dossier avant le comité de validation de fin de mois, mais je ne sais pas exactement quelles pièces votre organisme doit nous fournir et lesquelles nous devons transmettre nous-mêmes. Pouvez-vous me détailler la procédure, les délais de dépôt et le format attendu ? Nous avons déjà eu un refus l'an dernier pour un dossier incomplet, je souhaite éviter que cela se reproduise.\n\nMerci par avance pour votre retour,\n\nGilles Antunes\nResponsable SI\nArdelia Web SASU, Montpellier"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Antunes,\n\nLa procédure est plus simple qu'il n'y paraît. Pour un dossier de prise en charge, votre OPCO attend trois éléments : la convention de formation signée, le programme de chaque session et le devis détaillé. Les deux prestations sont éligibles. Je vous joins les trois documents au format attendu, déjà remplis avec les références de votre entreprise.\n\nIl faut déposer la demande sur le portail de l'OPCO au moins deux semaines avant le démarrage de la première session, sinon le financement n'est pas garanti. Pour l'accompagnement Bronze, l'OPCO demande en plus un tableau des huit journées avec les dates prévues. Je vous ai préparé ce tableau, il suffit de compléter les dates une fois le planning calé.\n\nSi votre DRH veut un interlocuteur à l'OPCO, je peux lui donner le contact du chargé d'affaires qui suit les dossiers de notre cabinet.\n\nYohann Le Bihan\nService client LutecIA Consulting"
+    "content": "Bonjour Monsieur Antunes,\n\nLa procédure est plus simple qu'il n'y paraît. Pour un dossier de prise en charge, votre OPCO attend trois éléments : la convention de formation signée, le programme de chaque session et le devis détaillé. Les deux prestations sont éligibles. Je vous joins les trois documents au format attendu, déjà remplis avec les références de votre entreprise.\n\nIl faut déposer la demande sur le portail de l'OPCO au moins deux semaines avant le démarrage de la première session, sinon le financement n'est pas garanti. Pour l'accompagnement Bronze, l'OPCO demande en plus un tableau des journées prévues avec les dates. Je vous ai préparé ce tableau, il suffit de compléter les dates une fois le planning calé.\n\nSi votre DRH veut un interlocuteur à l'OPCO, je peux lui donner le contact du chargé d'affaires qui suit les dossiers de notre cabinet.\n\nYohann Le Bihan\nService client LutecIA Consulting"
    }
   ]
  },
@@ -16459,7 +16459,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous avons été rachetés par un groupe qui dispose déjà de ses propres prestataires pour la formation. Nous sommes donc obligés d'annuler la commande À l'aise IA Bronze (12 jours). Pouvez-vous me dire quelles démarches faire et si un remboursement est possible pour les journées non consommées ? Merci\nAurélie Tessandier, chargée de mission"
+    "content": "Bonjour, nous avons été rachetés par un groupe qui dispose déjà de ses propres prestataires pour la formation. Nous sommes donc obligés d'annuler la commande À l'aise IA Bronze (engagement d'un an). Pouvez-vous me dire quelles démarches faire et si un remboursement est possible pour les journées non consommées ? Merci\nAurélie Tessandier, chargée de mission"
    },
    {
     "sender": "support",
@@ -16773,11 +16773,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour Mathilde,\n\nSuite à la mission Gold, nous aimerions prolonger l'accompagnement de quelques semaines, le temps de finaliser le plan de contrôle et de former l'équipe qualité. Est-ce possible sans changer de formule ? Il nous reste une enveloppe de trois jours.\n\nPourriez-vous me chiffrer l'extension ?\n\nCordialement,\nAurélie"
+    "content": "Bonjour Mathilde,\n\nSuite à la mission Gold, nous aimerions prolonger l'accompagnement de quelques semaines, le temps de finaliser le plan de contrôle et de former l'équipe qualité. Est-ce possible sans changer de formule ? Il nous reste une enveloppe de trois semaines.\n\nPourriez-vous me chiffrer l'extension ?\n\nCordialement,\nAurélie"
    },
    {
     "sender": "support",
-    "content": "Bonjour Aurélie,\n\nOui, c'est possible : la formule Gold permet une extension sur les jours restants sans changer la structure. Je vous propose trois jours sur quatre semaines, avec le même consultant si sa disponibilité le permet. Je vous envoie le devis par retour, à faire valider côté achats.\n\nMathilde Roux-Ferrand"
+    "content": "Bonjour Aurélie,\n\nOui, c'est possible : la formule Gold permet une extension sur les semaines restantes sans changer la structure. Je vous propose trois semaines d'accompagnement, avec le même consultant si sa disponibilité le permet. Je vous envoie le devis par retour, à faire valider côté achats.\n\nMathilde Roux-Ferrand"
    }
   ]
  },
@@ -17341,11 +17341,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Salut Karim, merci pour le planning, il nous convient dans l'ensemble. Par contre pour la Gold, est-ce qu'on pourrait découper les 32 journées en deux blocs plutôt qu'en un seul bloc de cinq semaines ? Une de nos associées part en congé en fin de semaine prochaine et on ne veut pas bloquer l'équipe sur la même période. Dis-moi si c'est faisable et ce que ça change côté tarif, je n'ai pas envie de mauvaise surprise en fin de mois.\n\nMerci beaucoup, Bertrand"
+    "content": "Salut Karim, merci pour le planning, il nous convient dans l'ensemble. Par contre pour la Gold, est-ce qu'on pourrait découper l'accompagnement en deux blocs plutôt qu'en un seul bloc de cinq semaines ? Une de nos associées part en congé en fin de semaine prochaine et on ne veut pas bloquer l'équipe sur la même période. Dis-moi si c'est faisable et ce que ça change côté tarif, je n'ai pas envie de mauvaise surprise en fin de mois.\n\nMerci beaucoup, Bertrand"
    },
    {
     "sender": "support",
-    "content": "Bonjour Bertrand, pas de souci pour découper en deux blocs. Le tarif journalier reste le même et il n'y a aucun surcoût. Je vous propose un bloc de dix-huit jours avant la pause et un bloc de quatorze jours après, en gardant la formation Niveau 1 dans le premier. Le calendrier révisé arrive avant la fin de la semaine.\n\nKarim"
+    "content": "Bonjour Bertrand, pas de souci pour découper en deux blocs. Le tarif reste le même et il n'y a aucun surcoût. Je vous propose un bloc de trois semaines avant la pause et un bloc de deux semaines après, en gardant la formation Niveau 1 dans le premier. Le calendrier révisé arrive avant la fin de la semaine.\n\nKarim"
    }
   ]
  },
@@ -17449,7 +17449,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe vous informe que nous annulons la commande Gold de 24 jours. Le projet a été abandonné en interne lors du comité de direction, la décision est actée. Merci de nous indiquer les conditions d'annulation applicables et la date à partir de laquelle la facturation s'arrête.\n\nCordialement,\nJean-Philippe Spiess\nDirecteur des opérations, Spiess Galvanisation"
+    "content": "Bonjour,\n\nJe vous informe que nous annulons la commande Gold d'un an. Le projet a été abandonné en interne lors du comité de direction, la décision est actée. Merci de nous indiquer les conditions d'annulation applicables et la date à partir de laquelle la facturation s'arrête.\n\nCordialement,\nJean-Philippe Spiess\nDirecteur des opérations, Spiess Galvanisation"
    },
    {
     "sender": "support",
@@ -17944,7 +17944,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, l'OPCO nous a refusé la prise en charge de la formation N1. Ils disent qu'elle n'est pas dans leur liste et qu'il fallait un devis signé avant le début. Vous m'aviez assuré que c'était éligible, je ne comprends pas. J'ai besoin d'une solution pour les frais, sinon ma DG va me demander pourquoi on a payé 1600 euros pour rien.\nSerge Kouamé, directeur administratif, Transports Kouamé et Fils"
+    "content": "Bonjour, l'OPCO nous a refusé la prise en charge de la formation N1. Ils disent qu'elle n'est pas dans leur liste et qu'il fallait un devis signé avant le début. Vous m'aviez assuré que c'était éligible, je ne comprends pas. J'ai besoin d'une solution pour les frais, sinon ma DG va me demander pourquoi on a payé 1888 euros pour rien.\nSerge Kouamé, directeur administratif, Transports Kouamé et Fils"
    },
    {
     "sender": "support",
@@ -18082,11 +18082,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Notre licence Absolutelegix arrive à échéance à la fin du mois. Je souhaite la renouveler pour un an, mais avec un nombre d'utilisateurs passé à vingt-cinq, contre quinze aujourd'hui. Pouvez-vous me faire un devis avec le prorata, et confirmer que le renouvellement se fait avant l'échéance pour éviter une coupure ? Bien à vous, Gwenaël Le Scouarnec"
+    "content": "Notre licence Absolutelegix arrive à échéance à la fin du mois. Je souhaite la renouveler pour un an, mais avec un nombre d'utilisateurs passé à cinq, contre trois aujourd'hui. Pouvez-vous me faire un devis avec le prorata, et confirmer que le renouvellement se fait avant l'échéance pour éviter une coupure ? Bien à vous, Gwenaël Le Scouarnec"
    },
    {
     "sender": "support",
-    "content": "Bonjour Gwenaël, le devis de renouvellement avec vingt-cinq utilisateurs est ci-joint. Le prorata de l'extension court à partir de la signature, et votre accès reste actif jusqu'à la date d'échéance actuelle : il n'y a donc aucune coupure à craindre. Une fois le bon de commande signé, la nouvelle licence est active dans l'heure. Karim Bensaïd"
+    "content": "Bonjour Gwenaël, le devis de renouvellement avec cinq utilisateurs est ci-joint. Le prorata de l'extension court à partir de la signature, et votre accès reste actif jusqu'à la date d'échéance actuelle : il n'y a donc aucune coupure à craindre. Une fois le bon de commande signé, la nouvelle licence est active dans l'heure. Karim Bensaïd"
    }
   ]
  },
@@ -18482,15 +18482,15 @@
   ]
  },
  "T1347": {
-  "subject": "prolongation de deux jours",
+  "subject": "prolongation de deux semaines",
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, nous souhaiterions prolonger l'accompagnement de deux journées supplémentaires, à voir après le prochain comité. Est-ce possible sans avenant complet ? Merci.\n\nÉB"
+    "content": "Bonjour, nous souhaiterions prolonger l'accompagnement de deux semaines supplémentaires, à voir après le prochain comité. Est-ce possible sans avenant complet ? Merci.\n\nÉB"
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Benhamou,\n\nC'est possible par un simple avenant de deux jours, au tarif de votre contrat. Je vous envoie le document à signer dès que vous me confirmez la date du comité.\n\nMathilde"
+    "content": "Bonjour Madame Benhamou,\n\nC'est possible par un simple avenant de deux semaines, au tarif de votre contrat. Je vous envoie le document à signer dès que vous me confirmez la date du comité.\n\nMathilde"
    }
   ]
  },
@@ -18872,7 +18872,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nDans le cadre de la session Bronze de 16 jours, nos équipes vont travailler avec des outils d'IA générative. Pouvez-vous me dire lesquels sont prévus par le consultant, et si nos collaborateurs doivent disposer de licences payantes (type ChatGPT Team ou Copilot) pour suivre les exercices ? Nous sommes huit à participer et ma DG voudra connaître le coût avant de valider. Merci par avance.\n\nNicolas Tardy\nResponsable SI"
+    "content": "Bonjour,\n\nDans le cadre de l'accompagnement Bronze annuel, nos équipes vont travailler avec des outils d'IA générative. Pouvez-vous me dire lesquels sont prévus par le consultant, et si nos collaborateurs doivent disposer de licences payantes (type ChatGPT Team ou Copilot) pour suivre les exercices ? Nous sommes huit à participer et ma DG voudra connaître le coût avant de valider. Merci par avance.\n\nNicolas Tardy\nResponsable SI"
    },
    {
     "sender": "support",
@@ -19732,11 +19732,11 @@
   ]
  },
  "T1441": {
-  "subject": "annulation Bronze 20 jours",
+  "subject": "annulation Bronze annuel",
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je vous informe que nous annulons l'accompagnement À l'aise IA Bronze de vingt jours. Une nouvelle direction générale vient d'arriver et les priorités du syndicat ont changé. Les jours déjà consommés seront bien sûr facturés. Pouvez-vous me confirmer le décompte et la procédure ?\n\nGaëtan Corre, DGS"
+    "content": "Bonjour, je vous informe que nous annulons l'accompagnement À l'aise IA Bronze annuel. Une nouvelle direction générale vient d'arriver et les priorités du syndicat ont changé. Les jours déjà consommés seront bien sûr facturés. Pouvez-vous me confirmer le décompte et la procédure ?\n\nGaëtan Corre, DGS"
    },
    {
     "sender": "support",
@@ -20072,7 +20072,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe lis dans le récapitulatif de fin de mission une ligne intitulée licences outils IA, d'un montant que je n'avais pas vu dans le devis. Personne ne m'a prévenu que les ateliers nécessiteraient des licences payantes, alors que j'ai validé un accompagnement à 19200 euros HT en pensant que tout était inclus. On m'avait assuré qu'aucun achat supplémentaire ne serait nécessaire. Je vous demande d'expliquer cette ligne et de me proposer son retrait ou un geste, sans quoi je remonterai le sujet à notre actionnaire. J'attends votre réponse avec une certaine impatience.\n\nGhislain Hubert"
+    "content": "Bonjour,\n\nJe lis dans le récapitulatif de fin de mission une ligne intitulée licences outils IA, d'un montant que je n'avais pas vu dans le devis. Personne ne m'a prévenu que les ateliers nécessiteraient des licences payantes, alors que j'ai validé un accompagnement à 36000 euros HT en pensant que tout était inclus. On m'avait assuré qu'aucun achat supplémentaire ne serait nécessaire. Je vous demande d'expliquer cette ligne et de me proposer son retrait ou un geste, sans quoi je remonterai le sujet à notre actionnaire. J'attends votre réponse avec une certaine impatience.\n\nGhislain Hubert"
    },
    {
     "sender": "support",
@@ -20154,7 +20154,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, pour la session en intra du niveau 1 nous souhaitons la faire dans la salle de formation de notre site d'Aurillac, qui accueille une quinzaine de personnes avec un écran fixe. Nous serons une douzaine, dont les équipes conformité et achats. Est-ce qu'il faut un vidéoprojecteur ou vous venez avec le vôtre ? Pour les huit jours de Gold, les mardis conviendraient mieux à la DRH, mais je ne sais pas encore si mon N+1 sera disponible ce trimestre. Bien à vous, Éloïse Lafon"
+    "content": "Bonjour, pour la session en intra du niveau 1 nous souhaitons la faire dans la salle de formation de notre site d'Aurillac, qui accueille une quinzaine de personnes avec un écran fixe. Nous serons une douzaine, dont les équipes conformité et achats. Est-ce qu'il faut un vidéoprojecteur ou vous venez avec le vôtre ? Pour l'accompagnement Gold, les mardis conviendraient mieux à la DRH, mais je ne sais pas encore si mon N+1 sera disponible ce trimestre. Bien à vous, Éloïse Lafon"
    },
    {
     "sender": "support",
@@ -21337,7 +21337,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Gruel, votre analyse est juste. L'avenant pour deux personnes supplémentaires représente 1 600 euros HT, sur la même base de jours.\n\nPour les sessions, nous pouvons scinder le groupe en deux, ce qui limite l'impact sur les équipes. Pour les prérequis, je vous propose un test rapide en amont pour les deux arrivants.\n\nYohann Le Bihan"
+    "content": "Bonjour Madame Gruel, votre analyse est juste. L'avenant pour deux personnes supplémentaires représente 1 888 euros HT, sur la même base de jours.\n\nPour les sessions, nous pouvons scinder le groupe en deux, ce qui limite l'impact sur les équipes. Pour les prérequis, je vous propose un test rapide en amont pour les deux arrivants.\n\nYohann Le Bihan"
    }
   ]
  },
@@ -22022,11 +22022,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour Monsieur Marchetti,\n\nNous envisageons de prolonger l'accompagnement de quelques semaines, quatre jours ouvrés au maximum, pour finir le cadrage des cas d'usage sur les sites de Lyon et de Vénissieux. Je liste les risques que je vois : le planning de nos experts métiers, la fin de la période de validation de notre prestataire de sécurité, et le fait que le consultant ne connaît pas encore notre outil de gestion des incidents. Est-ce que la prolongation est possible sans nouveau devis complet ?\n\nKB"
+    "content": "Bonjour Monsieur Marchetti,\n\nNous envisageons de prolonger l'accompagnement de quelques semaines, quatre semaines au maximum, pour finir le cadrage des cas d'usage sur les sites de Lyon et de Vénissieux. Je liste les risques que je vois : le planning de nos experts métiers, la fin de la période de validation de notre prestataire de sécurité, et le fait que le consultant ne connaît pas encore notre outil de gestion des incidents. Est-ce que la prolongation est possible sans nouveau devis complet ?\n\nKB"
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Benhamou,\n\nUne prolongation de quelques jours est possible par avenant, pas besoin d'un nouveau devis. Pour l'outil d'incidents, le consultant peut prendre une heure de prise en main en début de semaine prochaine.\n\nJe vous envoie l'avenant pour signature demain.\n\nSébastien"
+    "content": "Bonjour Monsieur Benhamou,\n\nUne prolongation de quelques semaines est possible par avenant, pas besoin d'un nouveau devis. Pour l'outil d'incidents, le consultant peut prendre une heure de prise en main en début de semaine prochaine.\n\nJe vous envoie l'avenant pour signature demain.\n\nSébastien"
    }
   ]
  },
@@ -22441,7 +22441,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous allons passer de 5 à 12 utilisateurs sur Absolutelegix, avec des rôles différents : direction, juridique, achats, et deux responsables de site. J'aimerais comprendre comment la plateforme gère les droits. Peut-on limiter certaines vues par site ? Qui peut valider un plan d'action, et qui peut seulement le lire ? Enfin, est-il possible de désactiver le compte d'un ancien collaborateur tout en gardant son historique de modifications ? C'est une demande de notre comité d'audit. Merci d'avance pour votre aide.\n\nAnne Gauthier\nResponsable conformité, SOFIMEG SAS"
+    "content": "Bonjour,\n\nNous allons passer de 2 à 5 utilisateurs sur Absolutelegix, avec des rôles différents : direction, juridique, achats, et deux responsables de site. J'aimerais comprendre comment la plateforme gère les droits. Peut-on limiter certaines vues par site ? Qui peut valider un plan d'action, et qui peut seulement le lire ? Enfin, est-il possible de désactiver le compte d'un ancien collaborateur tout en gardant son historique de modifications ? C'est une demande de notre comité d'audit. Merci d'avance pour votre aide.\n\nAnne Gauthier\nResponsable conformité, SOFIMEG SAS"
    },
    {
     "sender": "support",
@@ -22819,11 +22819,11 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Neveu, pour des équipes sans pratique de l'IA générative, je vous conseille le niveau 1 sur deux jours, mais découpé en demi-journées comme vous le souhaitez. Pour quinze personnes en intra, le tarif est de 1 600 euros HT par personne sur ce format, soit 24 000 euros HT pour le groupe. Je peux vous envoyer une proposition détaillée avec le programme si vous voulez la faire passer au comité. Pauline"
+    "content": "Bonjour Madame Neveu, pour des équipes sans pratique de l'IA générative, je vous conseille le niveau 1 sur deux jours, mais découpé en demi-journées comme vous le souhaitez. Pour une session en intra, le tarif est de 1 888 euros HT par session sur ce format, frais de préparation inclus. Je peux vous envoyer une proposition détaillée avec le programme si vous voulez la faire passer au comité. Pauline"
    },
    {
     "sender": "client",
-    "content": "Le prix est un peu plus haut que ce que j'imaginais, je dois vérifier s'il y a une enveloppe. Ce qui m'intéresse surtout c'est que les exercices soient sur nos cas réels de sinistres et pas sur des exemples génériques. C'est possible ? Vous m'avez dit 1 600 euros par personne ou par session ?"
+    "content": "Le prix est un peu plus haut que ce que j'imaginais, je dois vérifier s'il y a une enveloppe. Ce qui m'intéresse surtout c'est que les exercices soient sur nos cas réels de sinistres et pas sur des exemples génériques. C'est possible ? Vous m'avez dit 1 888 euros par personne ou par session ?"
    }
   ]
  },
@@ -23795,7 +23795,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nNous avions bien envoyé le bon de commande de l'abonnement Veillautomatix en fin de mois dernier. La facture de 10 800 euros est arrivée sans le numéro de bon, donc notre service comptable la bloque. Bravo pour la réactivité, ça a fait gagner du temps à tout le monde. Pouvez-vous réémettre la facture avec le numéro {order_number} ? L'adresse de facturation n'a pas changé.\n\nSamira Hadjadj\nPharmacien responsable, Pharmacie Hadjadj & Fils"
+    "content": "Bonjour,\n\nNous avions bien envoyé le bon de commande de l'abonnement Veillautomatix en fin de mois dernier. La facture de 2 700 euros est arrivée sans le numéro de bon, donc notre service comptable la bloque. Bravo pour la réactivité, ça a fait gagner du temps à tout le monde. Pouvez-vous réémettre la facture avec le numéro {order_number} ? L'adresse de facturation n'a pas changé.\n\nSamira Hadjadj\nPharmacien responsable, Pharmacie Hadjadj & Fils"
    },
    {
     "sender": "support",
@@ -23821,7 +23821,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe reviens sur la commande {order_number} (À l'aise IA Gold, 8 jours). Notre direction générale a décidé de geler les dépenses non engagées jusqu'à la clôture des comptes, ce qui concerne notre programme IA. Aucune journée n'a été consommée, seules les formalités d'ouverture ont été faites. Pouvez-vous m'indiquer la procédure d'annulation et le sort de l'acompte éventuel ? Notre responsable financier, Hervé, veut un point clair avant le comité de fin de semaine.\n\nÉmilie Richard\nDirectrice juridique, HyPôle Occitanie SAS"
+    "content": "Bonjour,\n\nJe reviens sur la commande {order_number} (À l'aise IA Gold, engagement d'un an). Notre direction générale a décidé de geler les dépenses non engagées jusqu'à la clôture des comptes, ce qui concerne notre programme IA. Aucune journée n'a été consommée, seules les formalités d'ouverture ont été faites. Pouvez-vous m'indiquer la procédure d'annulation et le sort de l'acompte éventuel ? Notre responsable financier, Hervé, veut un point clair avant le comité de fin de semaine.\n\nÉmilie Richard\nDirectrice juridique, HyPôle Occitanie SAS"
    },
    {
     "sender": "support",
@@ -24007,11 +24007,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, je vous écris pour la troisième fois sur ce sujet. Lundi dernier j'ai demandé l'ouverture de comptes Veillautomatix pour les deux nouvelles responsables de pôle, Julie et Sandrine, avec les mêmes droits que mon équipe qualité. On m'a répondu que c'était pris en charge, or ni l'une ni l'autre n'a reçu d'invitation et la plateforme me dit toujours que nous sommes à onze utilisateurs sur dix. Nous payons un abonnement annuel à 10 800 euros HT et je n'ai pas envie de reprendre tout le process en interne parce que le support tourne en rond. Pourriez-vous enfin me dire quand ces comptes seront actifs ? Franck Dupuis, directeur des soins"
+    "content": "Bonjour, je vous écris pour la troisième fois sur ce sujet. Lundi dernier j'ai demandé l'ouverture de comptes Veillautomatix pour les deux nouvelles responsables de pôle, Julie et Sandrine, avec les mêmes droits que mon équipe qualité. On m'a répondu que c'était pris en charge, or ni l'une ni l'autre n'a reçu d'invitation et la plateforme me dit toujours que nous sommes à trois utilisateurs pour un seul siège. Nous payons un abonnement annuel à 900 euros HT et je n'ai pas envie de reprendre tout le process en interne parce que le support tourne en rond. Pourriez-vous enfin me dire quand ces comptes seront actifs ? Franck Dupuis, directeur des soins"
    },
    {
     "sender": "support",
-    "content": "Monsieur Dupuis, vous avez raison de vous plaindre, le dossier est resté bloqué chez nous pendant plusieurs jours et personne ne vous a relancé. La limite de dix utilisateurs était bien atteinte, il fallait un ajustement de l'offre que j'ai fait valider à la direction. Les deux comptes sont créés depuis ce matin, les invitations sont parties, et votre onzième siège est offert jusqu'à la fin de l'abonnement. Karim"
+    "content": "Monsieur Dupuis, vous avez raison de vous plaindre, le dossier est resté bloqué chez nous pendant plusieurs jours et personne ne vous a relancé. La limite d'un siège était bien atteinte, il fallait un ajustement de l'offre que j'ai fait valider à la direction. Les deux comptes sont créés depuis ce matin, les invitations sont parties, et vos deux sièges supplémentaires sont offerts jusqu'à la fin de l'abonnement. Karim"
    },
    {
     "sender": "client",
@@ -24192,7 +24192,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Vasseur, c'est possible. Nous pouvons établir un bon de commande cadre, à 4 000 euros HT pour la session niveau 2 déjà réalisée et pour les sessions à venir jusqu'à l'enveloppe que vous validez. Les factures seront rattachées à ce numéro, qui figurera dans l'intitulé de chaque facture. Je vous transmets le document à signer par votre direction des achats. Pauline Nguyen"
+    "content": "Bonjour Madame Vasseur, c'est possible. Nous pouvons établir un bon de commande cadre, à 4 720 euros HT pour la session niveau 2 déjà réalisée et pour les sessions à venir jusqu'à l'enveloppe que vous validez. Les factures seront rattachées à ce numéro, qui figurera dans l'intitulé de chaque facture. Je vous transmets le document à signer par votre direction des achats. Pauline Nguyen"
    }
   ]
  },
@@ -24227,7 +24227,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur, suite au rachat de notre association par le groupe Atlantic Insertion, la direction a décidé de ne plus faire appel à vos services et de passer par les prestataires du groupe. Je vous demande donc d'annuler la commande {order_number} de quatre jours d'À l'aise IA Bronze, et de me confirmer par écrit qu'aucune journée restante ne sera facturée. Notre président, Gérard Lebreton, est en copie de ce message. Océane Pineau, coordinatrice pédagogique, ASEV"
+    "content": "Madame, Monsieur, suite au rachat de notre association par le groupe Atlantic Insertion, la direction a décidé de ne plus faire appel à vos services et de passer par les prestataires du groupe. Je vous demande donc d'annuler la commande {order_number} d'À l'aise IA Bronze, et de me confirmer par écrit qu'aucune journée restante ne sera facturée. Notre président, Gérard Lebreton, est en copie de ce message. Océane Pineau, coordinatrice pédagogique, ASEV"
    },
    {
     "sender": "support",
@@ -24686,7 +24686,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur,\n\nJe reviens sur la commande {order_number}, À l'aise IA Bronze sur huit jours. Le contrat prévoit une équipe de dix personnes au plus. La direction vient de décider d'ajouter trois collègues de l'atelier de Montbéliard et deux personnes du site de Valdahon, soit dix au minimum, et douze si le chef d'équipe maintenance s'inscrit aussi. Ce n'était pas dans le périmètre initial et cela change la charge de votre consultant sur les ateliers. J'ai besoin de savoir si vous acceptez cet ajout, à quel tarif et si le nombre de journées change. Notre directeur de site, Patrice Lemaire, demande une réponse écrite avant vendredi. Je ne souhaite pas que ce point soit réglé par téléphone, je veux une trace écrite.\n\nCarole Iribarne\nResponsable formation, SCOP Atelier Rolland"
+    "content": "Madame, Monsieur,\n\nJe reviens sur la commande {order_number}, À l'aise IA Bronze, engagement d'un an. Le contrat prévoit une équipe de dix personnes au plus. La direction vient de décider d'ajouter trois collègues de l'atelier de Montbéliard et deux personnes du site de Valdahon, soit dix au minimum, et douze si le chef d'équipe maintenance s'inscrit aussi. Ce n'était pas dans le périmètre initial et cela change la charge de votre consultant sur les ateliers. J'ai besoin de savoir si vous acceptez cet ajout, à quel tarif et si le nombre de journées change. Notre directeur de site, Patrice Lemaire, demande une réponse écrite avant vendredi. Je ne souhaite pas que ce point soit réglé par téléphone, je veux une trace écrite.\n\nCarole Iribarne\nResponsable formation, SCOP Atelier Rolland"
    }
   ]
  },
@@ -25000,7 +25000,7 @@
    },
    {
     "sender": "support",
-    "content": "Bonjour Monsieur Perrin,\n\nC'est possible. Deux semaines représentent environ six jours supplémentaires au tarif de la grille Gold, montant que notre service commercial doit confirmer. Le bon de commande actuel ne couvre pas ces jours, il faudra un avenant. Je prépare la proposition et je la mets en attente de votre validation.\n\nKarim"
+    "content": "Bonjour Monsieur Perrin,\n\nC'est possible. Deux semaines représentent environ quatre jours supplémentaires au tarif de la grille Gold, montant que notre service commercial doit confirmer. Le bon de commande actuel ne couvre pas ces jours, il faudra un avenant. Je prépare la proposition et je la mets en attente de votre validation.\n\nKarim"
    },
    {
     "sender": "client",
@@ -25021,7 +25021,7 @@
    },
    {
     "sender": "client",
-    "content": "Merci. Juste une question : si l'on dépasse les vingt jours, le tarif journalier reste celui de la grille actuelle ? Je veux que la direction valide avant de signer. Merci, Claire"
+    "content": "Merci. Juste une question : si l'on prolonge au-delà de la période prévue, le tarif journalier reste celui de la grille actuelle ? Je veux que la direction valide avant de signer. Merci, Claire"
    }
   ]
  },
@@ -25216,7 +25216,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur, Je vous écris car nous n'avons toujours pas reçu le document qui précise les livrables attendus en fin de mission d'accompagnement Gold (16 jours). Notre comité syndical doit examiner le bilan lors de sa prochaine réunion et nous ne pouvons pas le préparer sans cette liste. Merci de me la transmettre au plus vite. Chantal Bérard, Directrice générale des services, Syndicat départemental d'énergie des Landes, Mont-de-Marsan"
+    "content": "Madame, Monsieur, Je vous écris car nous n'avons toujours pas reçu le document qui précise les livrables attendus en fin de mission d'accompagnement Gold. Notre comité syndical doit examiner le bilan lors de sa prochaine réunion et nous ne pouvons pas le préparer sans cette liste. Merci de me la transmettre au plus vite. Chantal Bérard, Directrice générale des services, Syndicat départemental d'énergie des Landes, Mont-de-Marsan"
    }
   ]
  },
@@ -25328,7 +25328,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Nous annulons la commande {order_number} (Platinium 48 jours). Les dates proposées ne sont compatibles ni avec nos assemblées ni avec les travaux de la saison. Peut-on reporter sans frais, ou faut-il annuler ?\nYoann Roux"
+    "content": "Nous annulons la commande {order_number} (Platinium, engagement d'un an). Les dates proposées ne sont compatibles ni avec nos assemblées ni avec les travaux de la saison. Peut-on reporter sans frais, ou faut-il annuler ?\nYoann Roux"
    },
    {
     "sender": "support",
@@ -25436,7 +25436,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nAprès réflexion interne, nous avons décidé d'abandonner le projet d'intégration de l'IA dans nos ateliers. Je vous demande donc d'annuler la commande {order_number}, formation niveau 1 en une session pour 1 600 euros HT. Nous n'avons pas encore eu la session et je vous demande de ne rien facturer. Merci de me confirmer l'annulation par écrit. Notre directeur général a demandé à être informé, je le mets en copie de ce message.\n\nNicolas Tardy\nResponsable SI, Ateliers Tardy, Tarare"
+    "content": "Bonjour,\n\nAprès réflexion interne, nous avons décidé d'abandonner le projet d'intégration de l'IA dans nos ateliers. Je vous demande donc d'annuler la commande {order_number}, formation niveau 1 en une session pour 1 888 euros HT. Nous n'avons pas encore eu la session et je vous demande de ne rien facturer. Merci de me confirmer l'annulation par écrit. Notre directeur général a demandé à être informé, je le mets en copie de ce message.\n\nNicolas Tardy\nResponsable SI, Ateliers Tardy, Tarare"
    },
    {
     "sender": "support",
@@ -25449,7 +25449,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, Je vous informe que nous annulons la commande d'accompagnement Bronze (6 jours). Le projet a été abandonné en interne suite à une réorganisation. Je souhaite savoir ce qui reste dû et quelle est la procédure. Davide Marchetti, directeur des opérations, Marchetti Thermique"
+    "content": "Bonjour, Je vous informe que nous annulons la commande d'accompagnement Bronze. Le projet a été abandonné en interne suite à une réorganisation. Je souhaite savoir ce qui reste dû et quelle est la procédure. Davide Marchetti, directeur des opérations, Marchetti Thermique"
    },
    {
     "sender": "support",
@@ -25522,7 +25522,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, pour la commande {order_number} (À l'aise IA Gold sur vingt-quatre jours plus trois jours sur mesure), nous aimerions passer une partie des journées en distanciel, notamment les ateliers de sensibilisation pour l'équipe de nuit. Est-ce possible sans remettre en cause le tarif ?\n\nBien cordialement,\nCarole Iribarne"
+    "content": "Bonjour, pour la commande {order_number} (À l'aise IA Gold en engagement d'un an, plus trois jours sur mesure), nous aimerions passer une partie des journées en distanciel, notamment les ateliers de sensibilisation pour l'équipe de nuit. Est-ce possible sans remettre en cause le tarif ?\n\nBien cordialement,\nCarole Iribarne"
    }
   ]
  },
@@ -25784,7 +25784,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, Nous annulons la commande d'accompagnement Gold (8 jours), le projet a été arrêté en interne. Une journée a déjà été réalisée, je suppose qu'elle reste à payer ? Merci de me confirmer par écrit le montant exact et les modalités. Hélène Carpentier, directrice juridique, Banque Coopérative Artésienne"
+    "content": "Bonjour, Nous annulons la commande d'accompagnement Gold, le projet a été arrêté en interne. Une journée a déjà été réalisée, je suppose qu'elle reste à payer ? Merci de me confirmer par écrit le montant exact et les modalités. Hélène Carpentier, directrice juridique, Banque Coopérative Artésienne"
    },
    {
     "sender": "support",
@@ -25823,7 +25823,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe vous écris au sujet de la répartition des 32 journées du Platinium. Notre directeur, Éric Morvan, souhaite qu'une partie des journées se fasse en distanciel, pour limiter les allers-retours entre Auray et Vannes, où se trouve déjà la majorité de l'équipe. Je comprends que certains ateliers ont besoin du présentiel, notamment la cartographie des risques IA et les revues de conformité avec le comité. Pourriez-vous me proposer une répartition par type de journée, avec ce qui reste obligatoirement sur site ?\n\nJe dois présenter le calendrier au comité de pilotage d'ici la fin du mois prochain, donc une réponse cette semaine me rendrait service.\n\nCordialement,\nAnaïs Abiven\nResponsable formation, IP Armorique Sud"
+    "content": "Bonjour,\n\nJe vous écris au sujet de la répartition des journées du Platinium sur l'année. Notre directeur, Éric Morvan, souhaite qu'une partie des journées se fasse en distanciel, pour limiter les allers-retours entre Auray et Vannes, où se trouve déjà la majorité de l'équipe. Je comprends que certains ateliers ont besoin du présentiel, notamment la cartographie des risques IA et les revues de conformité avec le comité. Pourriez-vous me proposer une répartition par type de journée, avec ce qui reste obligatoirement sur site ?\n\nJe dois présenter le calendrier au comité de pilotage d'ici la fin du mois prochain, donc une réponse cette semaine me rendrait service.\n\nCordialement,\nAnaïs Abiven\nResponsable formation, IP Armorique Sud"
    }
   ]
  },
@@ -25892,7 +25892,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, Dans le cadre de l'accompagnement Bronze (12 jours), nous devons rédiger une charte d'usage de l'IA pour nos équipes. Avez-vous un modèle, ou est-ce que le consultant la rédige entièrement ? Il nous faut un premier jet avant le comité de pilotage. Bien à vous, Claire Ndiaye, pharmacienne responsable, GPMN Caen"
+    "content": "Bonjour, Dans le cadre de l'accompagnement Bronze, nous devons rédiger une charte d'usage de l'IA pour nos équipes. Avez-vous un modèle, ou est-ce que le consultant la rédige entièrement ? Il nous faut un premier jet avant le comité de pilotage. Bien à vous, Claire Ndiaye, pharmacienne responsable, GPMN Caen"
    },
    {
     "sender": "support",
@@ -26022,7 +26022,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour Monsieur Le Bihan,\n\nJe vous écris suite à l'atelier animé la semaine dernière par votre consultant, auprès de l'équipe maintenance et de l'équipe méthodes.\n\nRetour de l'équipe maintenance : les exemples présentés ne correspondent pas à nos machines, presses et fours, il n'y a pas de lignes automatisées chez nous. Trois personnes sur sept ont quitté la salle avant la fin. Le chef d'équipe me dit qu'on leur a parlé de maintenance prédictive sur des robots, sans rapport avec ce que nous faisons.\n\nRetour de l'équipe méthodes : plus positif, mais ils demandent les supports. Ils ne les ont pas reçus.\n\nCe que je vous demande : un atelier de rattrapage avec des cas tirés de nos fonderies, l'envoi des supports à l'équipe méthodes, et que le bon de commande de la suite, quarante jours pour 32000 euros HT, reste en attente de validation chez nous tant que le format n'est pas revu. Merci de me répondre avant la fin de la semaine.\n\nNadia Lacombe\nResponsable SI, Fonderies de Mazamet SAS"
+    "content": "Bonjour Monsieur Le Bihan,\n\nJe vous écris suite à l'atelier animé la semaine dernière par votre consultant, auprès de l'équipe maintenance et de l'équipe méthodes.\n\nRetour de l'équipe maintenance : les exemples présentés ne correspondent pas à nos machines, presses et fours, il n'y a pas de lignes automatisées chez nous. Trois personnes sur sept ont quitté la salle avant la fin. Le chef d'équipe me dit qu'on leur a parlé de maintenance prédictive sur des robots, sans rapport avec ce que nous faisons.\n\nRetour de l'équipe méthodes : plus positif, mais ils demandent les supports. Ils ne les ont pas reçus.\n\nCe que je vous demande : un atelier de rattrapage avec des cas tirés de nos fonderies, l'envoi des supports à l'équipe méthodes, et que le bon de commande de la suite, à 72000 euros HT pour l'accompagnement Gold, reste en attente de validation chez nous tant que le format n'est pas revu. Merci de me répondre avant la fin de la semaine.\n\nNadia Lacombe\nResponsable SI, Fonderies de Mazamet SAS"
    },
    {
     "sender": "support",
@@ -26113,7 +26113,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour, Je reviens vers vous au sujet de l'accompagnement Platinium (24 jours). Serait-il possible de passer trois journées en distanciel ? Les élus sont souvent indisponibles le matin et les agents des services techniques doivent rester sur le terrain. On a bien vu que c'était possible pour d'autres collectivités. Merci beaucoup, c'est une belle dynamique de travail chez nous. Benoît Turpin, directeur général des services, Ville de Chemillé-en-Anjou"
+    "content": "Bonjour, Je reviens vers vous au sujet de l'accompagnement Platinium. Serait-il possible de passer trois journées en distanciel ? Les élus sont souvent indisponibles le matin et les agents des services techniques doivent rester sur le terrain. On a bien vu que c'était possible pour d'autres collectivités. Merci beaucoup, c'est une belle dynamique de travail chez nous. Benoît Turpin, directeur général des services, Ville de Chemillé-en-Anjou"
    }
   ]
  },
@@ -26447,7 +26447,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Madame, Monsieur,\n\nNous venons de valider la commande {order_number}, la formule À l'aise IA Gold sur 24 jours complétée par la prestation sur mesure sur 15 jours. Je souhaiterais maintenant organiser le calendrier de la mission avant le comité de direction de fin du mois.\n\nJe précise le contexte : nous exploitons trois entrepôts, dont celui de Lormont, et la prestation sur mesure porte sur l'audit de nos flux de données entre le TMS et la comptabilité. Notre directrice générale, Mme Garnier, souhaite connaître la répartition entre présentiel et distanciel, ainsi que les jours où le consultant sera sur site. Il nous faut aussi un nom de référent côté LutecIA pour les échanges avec notre DSI.\n\nPouvez-vous me confirmer une date de démarrage au plus tôt ? Notre service comptabilité est mobilisé par la clôture annuelle jusqu'à la semaine prochaine. Je vous serais reconnaissant de me transmettre un planning prévisionnel par écrit.\n\nJe vous remercie par avance,\nJulien Aubry\nDirecteur administratif et financier\nLormont Services Portuaires SAS"
+    "content": "Madame, Monsieur,\n\nNous venons de valider la commande {order_number}, la formule À l'aise IA Gold en engagement d'un an, complétée par la prestation sur mesure sur 15 jours. Je souhaiterais maintenant organiser le calendrier de la mission avant le comité de direction de fin du mois.\n\nJe précise le contexte : nous exploitons trois entrepôts, dont celui de Lormont, et la prestation sur mesure porte sur l'audit de nos flux de données entre le TMS et la comptabilité. Notre directrice générale, Mme Garnier, souhaite connaître la répartition entre présentiel et distanciel, ainsi que les jours où le consultant sera sur site. Il nous faut aussi un nom de référent côté LutecIA pour les échanges avec notre DSI.\n\nPouvez-vous me confirmer une date de démarrage au plus tôt ? Notre service comptabilité est mobilisé par la clôture annuelle jusqu'à la semaine prochaine. Je vous serais reconnaissant de me transmettre un planning prévisionnel par écrit.\n\nJe vous remercie par avance,\nJulien Aubry\nDirecteur administratif et financier\nLormont Services Portuaires SAS"
    }
   ]
  },
@@ -26595,7 +26595,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nSuite à notre échange téléphonique, je vous confirme que nous souhaitons prolonger l'accompagnement de quelques semaines après la fin du Bronze. Notre DSI a identifié deux chantiers qui n'étaient pas prévus : la revue des accès à notre environnement de données, et l'appui sur la documentation de nos traitements de données de santé.\n\nNous avons déjà commandé le niveau 1 et les 8 jours Bronze (référence {order_number}), mais nous aimerions quatre jours supplémentaires au même tarif journalier. Pouvez-vous me proposer un devis et m'indiquer si le consultant actuel peut assurer la suite ? Notre équipe a beaucoup apprécié son travail. Nous devons ajuster le budget du projet avant la fin du mois.\n\nQuentin Lucas, DSI, Nexapharm"
+    "content": "Bonjour,\n\nSuite à notre échange téléphonique, je vous confirme que nous souhaitons prolonger l'accompagnement de quelques semaines après la fin du Bronze. Notre DSI a identifié deux chantiers qui n'étaient pas prévus : la revue des accès à notre environnement de données, et l'appui sur la documentation de nos traitements de données de santé.\n\nNous avons déjà commandé le niveau 1 et l'accompagnement Bronze (référence {order_number}), mais nous aimerions quatre jours supplémentaires au même tarif journalier. Pouvez-vous me proposer un devis et m'indiquer si le consultant actuel peut assurer la suite ? Notre équipe a beaucoup apprécié son travail. Nous devons ajuster le budget du projet avant la fin du mois.\n\nQuentin Lucas, DSI, Nexapharm"
    },
    {
     "sender": "support",
@@ -26840,11 +26840,11 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nAvant de valider la commande {order_number} de la formation Platinium sur vingt-quatre journées, je dois comprendre ce que deviendra le format. Notre direction a demandé qu'une partie des journées se fasse en distanciel pour limiter les déplacements des équipes. Le devis ne dit rien à ce sujet.\n\nJ'ai trois points qui me préoccupent. Premier point : acceptez-vous de basculer certaines journées en distanciel, et lesquelles ? Deuxième point : le tarif change-t-il ? Troisième point, et c'est le plus important pour nous : le risque de payer des journées sur place qui se transforment en visio sans cadre. Il faut que ce soit écrit.\n\nNathalie Ravier\nContrôleuse de gestion, Décolletage Vallée de l'Arve, Marignier"
+    "content": "Bonjour,\n\nAvant de valider la commande {order_number} de l'accompagnement Platinium annuel, je dois comprendre ce que deviendra le format. Notre direction a demandé qu'une partie des journées se fasse en distanciel pour limiter les déplacements des équipes. Le devis ne dit rien à ce sujet.\n\nJ'ai trois points qui me préoccupent. Premier point : acceptez-vous de basculer certaines journées en distanciel, et lesquelles ? Deuxième point : le tarif change-t-il ? Troisième point, et c'est le plus important pour nous : le risque de payer des journées sur place qui se transforment en visio sans cadre. Il faut que ce soit écrit.\n\nNathalie Ravier\nContrôleuse de gestion, Décolletage Vallée de l'Arve, Marignier"
    },
    {
     "sender": "support",
-    "content": "Bonjour Madame Ravier,\n\nVous avez raison, le devis aurait dû le préciser. Oui, jusqu'à huit des vingt-quatre journées peuvent être basculées en distanciel sans changement de tarif, à condition de le prévoir au moins une semaine à l'avance.\n\nJe joins un avenant type qui encadre ces journées, à faire signer avant le démarrage.\n\nMathilde Roux-Ferrand"
+    "content": "Bonjour Madame Ravier,\n\nVous avez raison, le devis aurait dû le préciser. Oui, jusqu'à huit journées de l'année peuvent être basculées en distanciel sans changement de tarif, à condition de le prévoir au moins une semaine à l'avance.\n\nJe joins un avenant type qui encadre ces journées, à faire signer avant le démarrage.\n\nMathilde Roux-Ferrand"
    },
    {
     "sender": "client",
@@ -26883,7 +26883,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Nous avons huit jours d'À l'aise IA Gold à caler, mais le calendrier est compliqué. La DSI migre vers le cloud d'ici la fin du trimestre, et notre équipe conformité passe en audit externe pendant la même période. Si l'intervention tombe pendant l'audit, ça ne fonctionnera pas. Pouvez-vous proposer des créneaux qui évitent ces deux périodes ? Je crains des décalages en cascade.\n\nAmandine Zerbib, DPO, Oriflux Compliance"
+    "content": "Nous avons encore des journées d'À l'aise IA Gold à caler d'ici la fin de l'engagement, mais le calendrier est compliqué. La DSI migre vers le cloud d'ici la fin du trimestre, et notre équipe conformité passe en audit externe pendant la même période. Si l'intervention tombe pendant l'audit, ça ne fonctionnera pas. Pouvez-vous proposer des créneaux qui évitent ces deux périodes ? Je crains des décalages en cascade.\n\nAmandine Zerbib, DPO, Oriflux Compliance"
    },
    {
     "sender": "support",
@@ -27236,7 +27236,7 @@
   "messages": [
    {
     "sender": "client",
-    "content": "Bonjour,\n\nJe me permets de vous écrire au lancement de notre accompagnement Gold. Nous souhaitons rédiger avec le consultant une charte d'usage de l'IA pour l'ensemble des équipes, et notre comité de direction attend une première version pour la fin du mois. Le périmètre concerne nos équipes conformité et informatique, une dizaine de personnes, mais la charte doit s'appliquer à tout le groupe. Il faudra donc que le consultant puisse rencontrer les responsables des filiales, probablement lors d'une demi-journée à distance.\n\nAutre point : est-ce que l'abonnement Absolutelegix couvre les obligations de l'AI Act qui devront figurer dans la charte, ou faut-il un accompagnement spécifique ? Je ne voudrais pas découvrir cela après la signature de la charte. Et si le consultant peut être présent deux jours par semaine au lieu de un, je préfère le savoir dès maintenant pour le planning.\n\nGaëtan Aubry\nChef de projet transformation, Cabinet Aubry Assurances, Saint-Brieuc"
+    "content": "Bonjour,\n\nJe me permets de vous écrire au lancement de notre accompagnement Gold. Nous souhaitons rédiger avec le consultant une charte d'usage de l'IA pour l'ensemble des équipes, et notre comité de direction attend une première version pour la fin du mois. Le périmètre concerne nos équipes conformité et informatique, une dizaine de personnes, mais la charte doit s'appliquer à tout le groupe. Il faudra donc que le consultant puisse rencontrer les responsables des filiales, probablement lors d'une demi-journée à distance.\n\nAutre point : est-ce que l'abonnement Absolutelegix couvre les obligations de l'AI Act qui devront figurer dans la charte, ou faut-il un accompagnement spécifique ? Je ne voudrais pas découvrir cela après la signature de la charte. Et si le consultant peut être présent trois jours par semaine au lieu de deux, je préfère le savoir dès maintenant pour le planning.\n\nGaëtan Aubry\nChef de projet transformation, Cabinet Aubry Assurances, Saint-Brieuc"
    }
   ]
  },

@@ -66,8 +66,10 @@ def seed(db_path: Path, reference: datetime, allow_missing: bool = False) -> Non
     db.executescript(SCHEMA.read_text(encoding="utf-8"))
 
     db.executemany(
-        "INSERT INTO products (id, category, name, description, unit_price_ht, unit_label) VALUES (?, ?, ?, ?, ?, ?)",
-        [(p["id"], p["category"], p["name"], p["description"], p["unit_price_ht"], p["unit_label"]) for p in PRODUCTS],
+        """INSERT INTO products (id, category, name, description, unit_price_ht, unit_label, undiscounted_price_ht, pricing_note)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
+        [(p["id"], p["category"], p["name"], p["description"], p["unit_price_ht"], p["unit_label"],
+          p["undiscounted_price_ht"], p["pricing_note"]) for p in PRODUCTS],
     )
 
     order_dt = {idx: clock.at(o["days_ago"], o["hour"], f"o{idx}") for idx, o in enumerate(plan["orders"])}

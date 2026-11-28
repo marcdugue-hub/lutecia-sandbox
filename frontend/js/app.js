@@ -81,9 +81,13 @@ function lutecia() {
     unitLabel(p, q) {
       if (p.unit_label === "jour") return q > 1 ? "jours" : "jour";
       if (p.unit_label === "session") return q > 1 ? "sessions" : "session";
-      return q > 1 ? "abonnements" : "abonnement annuel";
+      if (p.unit_label === "an") return q > 1 ? "ans" : "an";
+      return q > 1 ? "sièges" : "siège";
     },
-    priceSuffix(p) { return { jour: "/ jour", session: "/ session", "abonnement annuel": "/ an" }[p.unit_label]; },
+    unitShort(u, q) { return { jour: "j", session: "sess.", an: "an" + (q > 1 ? "s" : ""), "siège / an": "siège" + (q > 1 ? "s" : "") }[u] || ""; },
+    priceSuffix(p) { return { jour: "/ jour", session: "/ session", an: "/ an", "siège / an": "/ siège / an" }[p.unit_label]; },
+    discount(p) { return p.undiscounted_price_ht ? p.undiscounted_price_ht - p.unit_price_ht : 0; },
+    discountPct(p) { return p.undiscounted_price_ht ? Math.round(100 * (1 - p.unit_price_ht / p.undiscounted_price_ht)) : 0; },
     itemsSummary(o) { return (o.items || []).map((i) => `${i.product_name} × ${i.quantity}`).join(" · "); },
     toast(msg) { this.toastMsg = msg; clearTimeout(this._t); this._t = setTimeout(() => (this.toastMsg = ""), 3200); },
 
@@ -252,7 +256,7 @@ function lutecia() {
       Chart.defaults.font.size = 12;
       Chart.defaults.color = "#7a6e65";
       const grid = { color: "rgba(40,32,28,.08)", drawTicks: false };
-      const axisEur = { grid, border: { display: false }, ticks: { padding: 8, callback: (v) => (v >= 1000 ? num.format(v / 1000) + " k€" : v + " €") } };
+      const axisEur = { grid, border: { display: false }, ticks: { padding: 8, callback: (v) => (v >= 1e6 ? num.format(v / 1e6) + " M€" : v >= 1000 ? num.format(v / 1000) + " k€" : v + " €") } };
       const tooltip = {
         backgroundColor: "#28201c", titleColor: "#f7ede1", bodyColor: "#f7ede1", padding: 10, cornerRadius: 8,
         titleFont: { family: "'DM Mono', monospace", size: 11 }, boxPadding: 4,
@@ -304,7 +308,7 @@ function lutecia() {
         },
         options: {
           indexAxis: "y", maintainAspectRatio: false,
-          plugins: { legend: { display: false }, tooltip: { ...tooltip, callbacks: { label: (c) => { const p = prods[c.dataIndex]; return [` ${p.category}`, ` CA HT : ${eur.format(p.revenue_ht)}`, ` ${num.format(p.orders)} commandes · ${num.format(p.quantity)} ${p.unit_label === "jour" ? "jours" : p.unit_label === "session" ? "sessions" : "abonnements"}`]; } } } },
+          plugins: { legend: { display: false }, tooltip: { ...tooltip, callbacks: { label: (c) => { const p = { ...prods[c.dataIndex] }; return [` ${p.category}`, ` CA HT : ${eur.format(p.revenue_ht)}`, ` ${num.format(p.orders)} commandes · ${num.format(p.quantity)} ${this.unitLabel(p, p.quantity)}`]; } } } },
           scales: { x: axisEur, y: { grid: { display: false }, border: { color: "#28201c" }, ticks: { color: "#28201c" } } },
         },
       });

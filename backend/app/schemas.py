@@ -16,7 +16,9 @@ class Product(BaseModel):
     description: str
     unit_price_ht: float
     unit_price_ttc: float
-    unit_label: str
+    unit_label: str = Field(description="an (accompagnement annuel), siège / an, session ou jour")
+    undiscounted_price_ht: Optional[float] = Field(default=None, description="Prix avant remise, s'il y en a une")
+    pricing_note: Optional[str] = Field(default=None, description="Détail du calcul du prix")
 
 
 # ---------- Clients ----------

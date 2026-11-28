@@ -66,19 +66,21 @@ Accessible par le bouton **Connexion Backoffice** (sans authentification), avec 
 
 ### Catalogue
 
-Base tarifaire : 800 € HT par jour, TVA 20 %.
+Base tarifaire : 800 € HT par jour, TVA 20 %. Les accompagnements « À l'aise IA » sont des engagements d'un an, calculés sur 45 semaines ouvrées.
 
-| # | Catégorie | Offre | Prix HT |
-|---|---|---|---|
-| 1 | Accompagnement | À l'aise IA Bronze (1 jour / semaine) | 800 € / jour |
-| 2 | Accompagnement | À l'aise IA Gold (2 jours / semaine) | 800 € / jour |
-| 3 | Accompagnement | À l'aise IA Platinium (4 jours / semaine, remise 15 %) | 680 € / jour |
-| 4 | Plateforme IA | Veillautomatix, veille techno et cyber (abonnement annuel) | 10 800 € / an |
-| 5 | Plateforme IA | Absolutelegix, conformité EU AI Act, DORA, NIS2, ACPR, ISO 27001 / 9001 (abonnement annuel) | 14 400 € / an |
-| 6 | Formation | Formation Transformation IA, niveau 1 (2 jours) | 1 600 € |
-| 7 | Formation | Formation Transformation IA, niveau 2 (5 jours) | 4 000 € |
-| 8 | Formation | Formation Transformation IA, niveau 3 (10 jours) | 8 000 € |
-| 9 | Conseil | Prestation sur mesure (+15 %) | 920 € / jour |
+| # | Catégorie | Offre | Calcul | Prix HT |
+|---|---|---|---|---|
+| 1 | Accompagnement | À l'aise IA Bronze, 1 an | 45 semaines × 1 jour × 800 € | 36 000 € / an |
+| 2 | Accompagnement | À l'aise IA Gold, 1 an | 45 semaines × 2 jours × 800 € | 72 000 € / an |
+| 3 | Accompagnement | À l'aise IA Platinium, 1 an | 45 semaines × 4 jours × 680 € (remise de 15 %) | 122 400 € / an au lieu de 144 000 € |
+| 4 | Plateforme IA | Veillautomatix, veille techno et cyber | par siège utilisateur | 900 € / siège / an |
+| 5 | Plateforme IA | Absolutelegix, conformité EU AI Act, DORA, NIS2, ACPR, ISO 27001 / 9001 | par siège utilisateur | 900 € / siège / an |
+| 6 | Formation | Formation Transformation IA, niveau 1 (2 jours) | 1 600 € + 18 % de frais de préparation | 1 888 € / session |
+| 7 | Formation | Formation Transformation IA, niveau 2 (5 jours) | 4 000 € + 18 % de frais de préparation | 4 720 € / session |
+| 8 | Formation | Formation Transformation IA, niveau 3 (10 jours) | 8 000 € + 18 % de frais de préparation | 9 440 € / session |
+| 9 | Conseil | Prestation sur mesure | tarif journalier + 15 % | 920 € / jour |
+
+Dans les données, les sociétés commerciales (SA, SAS, SASU, SARL) ont souscrit de 1 à 12 sièges sur les plateformes, les autres organisations de 1 à 3.
 
 ---
 
