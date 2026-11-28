@@ -1,0 +1,24 @@
+LutecIA Sandbox
+Copyright 2026 Marc Dugué — Le sens de l'IA
+
+Ce produit est distribué sous licence Apache 2.0 (voir le fichier LICENSE),
+à l'exception des éléments suivants :
+
+1. Marque et logo « Le sens de l'IA »
+   Fichier : frontend/img/marque/logo-le-sens-de-l-ia.png
+   Le logo et la marque « Le sens de l'IA » sont la propriété exclusive de
+   Marc Dugué. Ils ne sont pas couverts par la licence Apache 2.0. Toute
+   reproduction, modification ou réutilisation, en dehors de l'affichage dans
+   la fenêtre « À propos » de ce logiciel, nécessite son autorisation écrite.
+   Une version dérivée de ce logiciel doit retirer ou remplacer ce logo.
+
+2. Polices de caractères (frontend/fonts/)
+   Cormorant Garamond, DM Sans et DM Mono sont distribuées sous licence
+   SIL Open Font License 1.1 (https://openfontlicense.org).
+
+3. Bibliothèques JavaScript (frontend/vendor/)
+   Alpine.js 3.14.1 (licence MIT) et Chart.js 4.4.1 (licence MIT).
+
+Données : LutecIA Consulting SARL, ses clients, ses commandes et ses échanges
+sont entièrement fictifs et ont été générés pour un usage pédagogique. Toute
+ressemblance avec des organisations ou des personnes existantes serait fortuite.

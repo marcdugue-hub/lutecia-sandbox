@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LutecIA Consulting</title>
+  <meta name="description" content="LutecIA Consulting SARL : accompagnement, plateformes et formations en transformation IA, cybersécurité et conformité.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="vendor/chart.umd.min.js"></script>
+  <script defer src="vendor/alpine.min.js"></script>
+</head>
+<body x-data="lutecia()" x-cloak>
+
+<!-- =====================================================================
+     VITRINE CLIENT
+     ===================================================================== -->
+<template x-if="mode === 'shop'">
+<div style="display:contents">
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#" @click.prevent="go('catalogue')">
+        <span class="brand-name">Lutec<span class="ia-i">I</span><span class="ia-a">A</span> Consulting</span>
+        <span class="brand-sub">SARL</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <button :class="{active: tab==='catalogue'}" @click="go('catalogue')">Catalogue</button>
+        <button :class="{active: tab==='panier'}" @click="go('panier')">Commande <span class="badge" x-show="cartCount" x-text="cartCount"></span></button>
+        <button x-show="user" :class="{active: tab==='compte'}" @click="go('compte')">Mon compte</button>
+        <button :class="{active: tab==='support'}" @click="go('support')">Service client</button>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-link" @click="modal='about'">À propos</button>
+        <template x-if="!user"><button class="btn btn-ghost btn-sm" @click="openLogin()">Connexion</button></template>
+        <template x-if="user">
+          <span style="display:flex;gap:8px;align-items:center">
+            <span class="who" x-text="user.contact_name" :title="user.company_name"></span>
+            <button class="btn btn-ghost btn-sm" @click="logout()">Se déconnecter</button>
+          </span>
+        </template>
+        <button class="btn btn-dark btn-sm" @click="openAdmin('orders')">Connexion Backoffice</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <!-- ---------- Catalogue ---------- -->
+      <section x-show="tab==='catalogue'">
+        <div class="hero">
+          <div>
+            <span class="eyebrow">Conseil · Plateformes · Formation</span>
+            <h1>Donner du <em>sens</em> à l'IA dans votre organisation</h1>
+            <p class="lead">LutecIA Consulting accompagne les entreprises et les acteurs publics dans leurs usages de l'IA, leur cybersécurité et leur conformité réglementaire : EU AI Act, DORA, NIS2, exigences de l'ACPR, ISO 27001 et ISO 9001.</p>
+            <p class="muted small">Tarif de référence : 800 € HT la journée · TVA 20 %</p>
+          </div>
+          <div class="hero-panel">
+            <ol>
+              <li><span><strong>Écouter</strong>vos équipes, vos contraintes, vos enjeux métier.</span></li>
+              <li><span><strong>Poser le cap</strong>des usages utiles, un cadre de confiance.</span></li>
+              <li><span><strong>Restituer</strong>des résultats concrets et des équipes autonomes.</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <hr class="rule">
+        <h2>Nos <em>offres</em></h2>
+        <div class="filters" role="group" aria-label="Filtrer par catégorie">
+          <template x-for="c in ['Toutes', ...CATEGORIES]" :key="c">
+            <button class="chip" :class="{active: catFilter===c}" @click="catFilter=c" x-text="c"></button>
+          </template>
+        </div>
+        <div class="grid-cards">
+          <template x-for="p in visibleProducts" :key="p.id">
+            <article class="card product">
+              <span class="cat-tag" :data-cat="p.category" x-text="p.category"></span>
+              <h3 x-text="p.name"></h3>
+              <p x-text="p.description"></p>
+              <div class="price">
+                <strong x-text="eur(p.unit_price_ht)"></strong>
+                <span x-text="'HT ' + priceSuffix(p)"></span>
+                <span x-text="'· ' + eur(p.unit_price_ttc) + ' TTC'"></span>
+              </div>
+              <div class="add-row">
+                <div class="qty" aria-label="Quantité">
+                  <button type="button" @click="step(p.id,-1)" aria-label="Diminuer">−</button>
+                  <input type="text" inputmode="numeric" x-model.number="qty[p.id]" :aria-label="'Quantité ' + p.name">
+                  <button type="button" @click="step(p.id,1)" aria-label="Augmenter">+</button>
+                </div>
+                <span class="qty-label" x-text="unitLabel(p, qty[p.id])"></span>
+                <button class="btn btn-primary btn-sm" style="margin-left:auto" @click="addToCart(p)">Ajouter au panier</button>
+              </div>
+            </article>
+          </template>
+        </div>
+      </section>
+
+      <!-- ---------- Panier ---------- -->
+      <section x-show="tab==='panier'">
+        <span class="eyebrow">Commande</span>
+        <h2>Votre <em>panier</em></h2>
+        <template x-if="orderDone">
+          <div class="card" style="margin-bottom:24px">
+            <div class="alert alert-ok">
+              Commande <strong x-text="orderDone.order_number"></strong> enregistrée (<span x-text="eur2(orderDone.total_ttc)"></span> TTC).
+              Elle est <strong>en attente de validation</strong> par nos équipes.
+            </div>
+            <p style="margin:16px 0 0"><button class="btn btn-ghost btn-sm" @click="go('compte')">Voir mes commandes</button></p>
+          </div>
+        </template>
+        <template x-if="!cart.length && !orderDone">
+          <div class="card empty">
+            <h3>Votre panier est <em>vide</em></h3>
+            <p>Parcourez le catalogue pour choisir un accompagnement, une plateforme ou une formation.</p>
+            <button class="btn btn-primary" @click="go('catalogue')">Voir le catalogue</button>
+          </div>
+        </template>
+        <template x-if="cart.length">
+          <div class="cart-layout">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Prestation</th><th class="num">Prix unitaire HT</th><th>Quantité</th><th class="num">Sous-total HT</th><th></th></tr></thead>
+                <tbody>
+                  <template x-for="line in cart" :key="line.product_id">
+                    <tr>
+                      <td><strong x-text="product(line.product_id).name"></strong><br><span class="muted small" x-text="product(line.product_id).category"></span></td>
+                      <td class="num" x-text="eur(product(line.product_id).unit_price_ht)"></td>
+                      <td>
+                        <div class="qty">
+                          <button @click="setLineQty(line, line.quantity-1)" aria-label="Diminuer">−</button>
+                          <input type="text" inputmode="numeric" :value="line.quantity" @change="setLineQty(line, $event.target.value)" aria-label="Quantité">
+                          <button @click="setLineQty(line, line.quantity+1)" aria-label="Augmenter">+</button>
+                        </div>
+                        <span class="qty-label" x-text="unitLabel(product(line.product_id), line.quantity)"></span>
+                      </td>
+                      <td class="num" x-text="eur2(product(line.product_id).unit_price_ht * line.quantity)"></td>
+                      <td><button class="btn btn-link small" @click="removeLine(line)">Retirer</button></td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+            <aside class="card">
+              <h3>Récapitulatif</h3>
+              <div class="totals">
+                <div><span>Total HT</span><span x-text="eur2(cartHT)"></span></div>
+                <div><span>TVA (20 %)</span><span x-text="eur2(cartTVA)"></span></div>
+                <div class="grand"><span>Total TTC</span><span x-text="eur2(cartTTC)"></span></div>
+              </div>
+              <p class="muted small" style="margin-top:16px" x-show="!user">Vous serez invité à vous connecter ou à créer votre compte en un clic.</p>
+              <p class="muted small" style="margin-top:16px" x-show="user">Commande passée au nom de <strong x-text="user && user.company_name"></strong>.</p>
+              <div class="alert alert-err" x-show="orderError" x-text="orderError" style="margin-bottom:12px"></div>
+              <button class="btn btn-primary" style="width:100%" @click="confirmOrder()">Confirmer la commande</button>
+              <p class="muted small" style="margin:10px 0 0">Aucun paiement en ligne : la commande est validée par nos équipes, puis facturée.</p>
+            </aside>
+          </div>
+        </template>
+      </section>
+
+      <!-- ---------- Mon compte ---------- -->
+      <section x-show="tab==='compte' && user">
+        <template x-if="user">
+          <div>
+            <span class="eyebrow">Espace client</span>
+            <h2>Bonjour <em x-text="user.contact_name.replace(/^Dr /,'Dr ').split(' ')[0] === 'Dr' ? user.contact_name : user.contact_name.split(' ')[0]"></em></h2>
+            <div class="split" style="margin-top:20px">
+              <div class="card">
+                <h3>Votre profil</h3>
+                <dl class="kv">
+                  <dt>Société</dt><dd x-text="user.company_name"></dd>
+                  <dt>Contact</dt><dd x-text="user.contact_name"></dd>
+                  <dt>Fonction</dt><dd x-text="user.job_title || '—'"></dd>
+                  <dt>E-mail</dt><dd x-text="user.email"></dd>
+                  <dt>Secteur</dt><dd x-text="user.sector || '—'"></dd>
+                  <dt>Ville</dt><dd x-text="user.city || '—'"></dd>
+                  <dt>Client depuis</dt><dd x-text="date(user.created_at)"></dd>
+                </dl>
+              </div>
+              <div>
+                <h3>Historique des commandes</h3>
+                <template x-if="!myOrders.length"><p class="muted">Aucune commande pour le moment.</p></template>
+                <template x-for="o in myOrders" :key="o.id">
+                  <div class="card" style="margin-bottom:12px;padding:18px 20px">
+                    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+                      <strong class="mono" x-text="o.order_number"></strong>
+                      <span class="status" :class="orderStatusClass(o.status)" x-text="o.status"></span>
+                    </div>
+                    <div class="muted small" x-text="date(o.created_at)"></div>
+                    <ul style="margin:10px 0;padding-left:18px;font-size:.92rem">
+                      <template x-for="i in o.items" :key="i.product_id">
+                        <li><span x-text="i.product_name"></span> × <span x-text="i.quantity"></span> <span class="muted" x-text="'(' + eur(i.subtotal_ht) + ' HT)'"></span></li>
+                      </template>
+                    </ul>
+                    <div style="text-align:right"><strong x-text="eur2(o.total_ttc)"></strong> <span class="muted small">TTC</span></div>
+                  </div>
+                </template>
+              </div>
+            </div>
+          </div>
+        </template>
+      </section>
+
+      <!-- ---------- Service client ---------- -->
+      <section x-show="tab==='support'">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Service client</span>
+            <h2>Une question, un <em>besoin</em> ?</h2>
+            <p>Notre équipe vous répond en général dans la journée ouvrée. Précisez la commande concernée pour un traitement plus rapide.</p>
+            <p class="muted small">Le service client est réservé aux titulaires d'un compte. Pas encore de compte ? <button class="btn-link" @click="openLogin('support'); loginMode='register'">Créez-le en un clic</button>.</p>
+          </div>
+          <div class="card">
+            <template x-if="supportDone">
+              <div>
+                <div class="alert alert-ok">Message bien reçu : ticket <strong x-text="supportDone.ticket_number"></strong>. Nous revenons vers vous rapidement.</div>
+                <p style="margin:16px 0 0"><button class="btn btn-ghost btn-sm" @click="supportDone=null">Écrire un autre message</button></p>
+              </div>
+            </template>
+            <form class="form" x-show="!supportDone" @submit.prevent="submitTicket()">
+              <template x-if="user">
+                <div class="alert alert-info">Message envoyé au nom de <strong x-text="user.contact_name"></strong> (<span x-text="user.company_name"></span>).</div>
+              </template>
+              <template x-if="!user">
+                <label>Adresse e-mail de votre compte
+                  <input type="email" required x-model="support.email" placeholder="prenom.nom@entreprise.fr" autocomplete="email">
+                </label>
+              </template>
+              <label>Sujet
+                <input type="text" required minlength="3" maxlength="200" x-model="support.subject">
+              </label>
+              <template x-if="user">
+                <label>Commande concernée (facultatif)
+                  <select x-model="support.order_id">
+                    <option value="">Aucune commande en particulier</option>
+                    <template x-for="o in myOrders" :key="o.id"><option :value="o.id" x-text="o.order_number + ' · ' + date(o.created_at) + ' · ' + o.status"></option></template>
+                  </select>
+                </label>
+              </template>
+              <label>Message
+                <textarea required minlength="5" x-model="support.message"></textarea>
+              </label>
+              <div class="alert alert-err" x-show="supportError">
+                <span x-text="supportError"></span>
+                <template x-if="/compte/.test(supportError)"><button type="button" class="btn-link" @click="openLogin('support'); loginMode='register'; loginForm.email=support.email">Créer un compte</button></template>
+              </div>
+              <div><button class="btn btn-primary" type="submit">Envoyer le message</button></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+</template>
+
+<!-- =====================================================================
+     BACK-OFFICE
+     ===================================================================== -->
+<template x-if="mode === 'admin'">
+<div style="display:contents">
+  <header class="bo-header on-dark">
+    <div class="container">
+      <span class="brand">
+        <span class="brand-name">Lutec<span class="ia-i">I</span><span class="ia-a">A</span></span>
+        <span class="brand-sub">Back-office</span>
+      </span>
+      <nav class="nav" aria-label="Back-office">
+        <button :class="{active: adminTab==='orders'}" @click="openAdmin('orders')">Commandes en cours</button>
+        <button :class="{active: adminTab==='customers'}" @click="openAdmin('customers')">Clients</button>
+        <button :class="{active: adminTab==='tickets'}" @click="openAdmin('tickets')">Support / Tickets</button>
+        <button :class="{active: adminTab==='dashboard'}" @click="openAdmin('dashboard')">Dashboard</button>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost btn-sm" @click="modal='about'">À propos</button>
+        <button class="btn btn-primary btn-sm" @click="leaveAdmin()">Déconnexion</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <!-- ---------- Commandes ---------- -->
+      <section x-show="adminTab==='orders'">
+        <div class="page-head">
+          <div><span class="eyebrow">Commandes</span><h2>Suivi des <em>commandes</em></h2></div>
+          <input type="search" class="search" placeholder="N° de commande, société, contact…" x-model="orders.search" @input.debounce.350ms="loadOrders(1)">
+        </div>
+        <div class="filters">
+          <button class="chip" :class="{active: !orders.status}" @click="filterOrders('')">Toutes</button>
+          <template x-for="s in ORDER_STATUSES" :key="s"><button class="chip" :class="{active: orders.status===s}" @click="filterOrders(s)" x-text="s"></button></template>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>N°</th><th>Date</th><th>Client</th><th>Prestations</th><th class="num">Total TTC</th><th>Statut</th></tr></thead>
+            <tbody>
+              <template x-for="o in orders.items" :key="o.id">
+                <tr>
+                  <td class="mono small" x-text="o.order_number"></td>
+                  <td class="small" x-text="date(o.created_at)"></td>
+                  <td><a href="#" @click.prevent="openCustomer(o.customer_id)" x-text="o.company_name"></a><br><span class="muted small" x-text="o.contact_name"></span></td>
+                  <td class="small" x-text="itemsSummary(o)"></td>
+                  <td class="num" x-text="eur2(o.total_ttc)"></td>
+                  <td>
+                    <select class="inline" :value="o.status" @change="changeOrderStatus(o, $event.target.value)" :aria-label="'Statut ' + o.order_number">
+                      <template x-for="s in ORDER_STATUSES" :key="s"><option :value="s" :selected="s===o.status" x-text="s"></option></template>
+                    </select>
+                  </td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <span x-text="num(orders.total) + ' commandes · page ' + orders.page + ' / ' + pages(orders)"></span>
+          <button class="btn btn-ghost btn-sm" :disabled="orders.page<=1" @click="loadOrders(orders.page-1)">Précédente</button>
+          <button class="btn btn-ghost btn-sm" :disabled="orders.page>=pages(orders)" @click="loadOrders(orders.page+1)">Suivante</button>
+        </div>
+      </section>
+
+      <!-- ---------- Clients ---------- -->
+      <section x-show="adminTab==='customers' && !customer">
+        <div class="page-head">
+          <div><span class="eyebrow">Clients</span><h2>Portefeuille <em>clients</em></h2></div>
+          <input type="search" class="search" placeholder="Société, contact, e-mail, ville…" x-model="customers.search" @input.debounce.350ms="loadCustomers(1)">
+        </div>
+        <div class="toolbar">
+          <label style="display:flex;gap:8px;align-items:center;font-weight:400">Trier par
+            <select class="inline" x-model="customers.sort" @change="loadCustomers(1)">
+              <option value="company_name">Nom de société</option>
+              <option value="revenue_ht">Chiffre d'affaires</option>
+              <option value="order_count">Nombre de commandes</option>
+              <option value="created_at">Date de création</option>
+            </select>
+          </label>
+          <label style="display:flex;gap:8px;align-items:center;font-weight:400">Afficher
+            <select class="inline" x-model="customers.with_orders" @change="loadCustomers(1)">
+              <option value="">Tous les comptes</option>
+              <option value="true">Clients ayant commandé</option>
+              <option value="false">Comptes sans commande</option>
+            </select>
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Société</th><th>Contact</th><th>E-mail</th><th>Secteur</th><th class="num">Commandes</th><th class="num">CA HT</th></tr></thead>
+            <tbody>
+              <template x-for="c in customers.items" :key="c.id">
+                <tr class="clickable" @click="openCustomer(c.id)">
+                  <td><strong x-text="c.company_name"></strong><br><span class="muted small" x-text="c.city"></span></td>
+                  <td x-text="c.contact_name"></td>
+                  <td class="small" x-text="c.email"></td>
+                  <td class="small" x-text="c.sector"></td>
+                  <td class="num" x-text="c.order_count"></td>
+                  <td class="num" x-text="eur(c.revenue_ht)"></td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <span x-text="num(customers.total) + ' comptes · page ' + customers.page + ' / ' + pages(customers)"></span>
+          <button class="btn btn-ghost btn-sm" :disabled="customers.page<=1" @click="loadCustomers(customers.page-1)">Précédente</button>
+          <button class="btn btn-ghost btn-sm" :disabled="customers.page>=pages(customers)" @click="loadCustomers(customers.page+1)">Suivante</button>
+        </div>
+      </section>
+
+      <!-- Fiche client -->
+      <section x-show="adminTab==='customers' && customer">
+        <template x-if="customer">
+          <div>
+            <button class="btn btn-link back" @click="customer=null; loadCustomers()">← Retour à la liste</button>
+            <span class="eyebrow" x-text="customer.sector"></span>
+            <h2 x-text="customer.company_name"></h2>
+            <div class="split">
+              <div class="card">
+                <h4>Coordonnées</h4>
+                <dl class="kv">
+                  <dt>Contact</dt><dd x-text="customer.contact_name"></dd>
+                  <dt>Fonction</dt><dd x-text="customer.job_title || '—'"></dd>
+                  <dt>E-mail</dt><dd><a :href="'mailto:' + customer.email" x-text="customer.email"></a></dd>
+                  <dt>Ville</dt><dd x-text="customer.city || '—'"></dd>
+                  <dt>Compte créé</dt><dd x-text="date(customer.created_at)"></dd>
+                  <dt>N° client</dt><dd class="mono" x-text="customer.id"></dd>
+                </dl>
+              </div>
+              <div class="kpis" style="margin:0">
+                <div class="kpi"><div class="label">Commandes</div><div class="value" x-text="customer.order_count"></div></div>
+                <div class="kpi"><div class="label">CA HT cumulé</div><div class="value" x-text="eur(customer.revenue_ht)"></div><div class="sub">hors commandes annulées</div></div>
+                <div class="kpi"><div class="label">Tickets</div><div class="value" x-text="customer.tickets.length"></div><div class="sub" x-text="customer.tickets.filter(t=>t.status!=='Terminé').length + ' ouvert(s)'"></div></div>
+              </div>
+            </div>
+
+            <div class="section-title"><h3>Commandes</h3></div>
+            <template x-if="!customer.orders.length"><p class="muted">Aucune commande.</p></template>
+            <div class="table-wrap" x-show="customer.orders.length">
+              <table>
+                <thead><tr><th>N°</th><th>Date</th><th>Prestations</th><th class="num">Total HT</th><th class="num">Total TTC</th><th>Statut</th></tr></thead>
+                <tbody>
+                  <template x-for="o in customer.orders" :key="o.id">
+                    <tr>
+                      <td class="mono small" x-text="o.order_number"></td>
+                      <td class="small" x-text="date(o.created_at)"></td>
+                      <td class="small" x-text="itemsSummary(o)"></td>
+                      <td class="num" x-text="eur2(o.total_ht)"></td>
+                      <td class="num" x-text="eur2(o.total_ttc)"></td>
+                      <td><span class="status" :class="orderStatusClass(o.status)" x-text="o.status"></span></td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="section-title"><h3>Tickets et échanges</h3></div>
+            <template x-if="!customer.tickets.length"><p class="muted">Aucun ticket.</p></template>
+            <template x-for="t in customer.tickets" :key="t.id">
+              <details class="ticket-card">
+                <summary>
+                  <span class="mono small" x-text="t.ticket_number"></span>
+                  <strong x-text="t.subject"></strong>
+                  <span class="status" :class="ticketStatusClass(t.status)" x-text="t.status"></span>
+                  <span class="sentiment" :class="sentimentClass(t.sentiment)" x-show="t.sentiment" x-text="t.sentiment"></span>
+                  <span class="muted small" style="margin-left:auto" x-text="date(t.created_at) + (t.order_number ? ' · ' + t.order_number : '')"></span>
+                </summary>
+                <div class="thread">
+                  <template x-for="m in t.messages" :key="m.id">
+                    <div class="msg" :class="'msg-' + m.sender_type"><div class="msg-meta" x-text="(m.sender_type==='client' ? customer.contact_name : 'Support LutecIA') + ' · ' + datetime(m.created_at)"></div><span x-text="m.content"></span></div>
+                  </template>
+                  <div><button class="btn btn-ghost btn-sm" @click="openTicket(t.id)">Ouvrir dans le support</button></div>
+                </div>
+              </details>
+            </template>
+          </div>
+        </template>
+      </section>
+
+      <!-- ---------- Tickets ---------- -->
+      <section x-show="adminTab==='tickets' && !ticket">
+        <div class="page-head">
+          <div><span class="eyebrow">Support</span><h2>Tickets <em>clients</em></h2></div>
+          <input type="search" class="search" placeholder="N°, sujet, société, contact…" x-model="tickets.search" @input.debounce.350ms="loadTickets(1)">
+        </div>
+        <div class="filters">
+          <button class="chip" :class="{active: !tickets.status}" @click="tickets.status=''; loadTickets(1)">Tous</button>
+          <template x-for="s in TICKET_STATUSES" :key="s"><button class="chip" :class="{active: tickets.status===s}" @click="tickets.status=s; loadTickets(1)" x-text="s"></button></template>
+          <span style="width:16px"></span>
+          <button class="chip" :class="{active: tickets.answered===''}" @click="tickets.answered=''; loadTickets(1)">Répondu ou non</button>
+          <button class="chip" :class="{active: tickets.answered==='true'}" @click="tickets.answered='true'; loadTickets(1)">Répondu</button>
+          <button class="chip" :class="{active: tickets.answered==='false'}" @click="tickets.answered='false'; loadTickets(1)">Non répondu</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>N°</th><th>Sujet</th><th>Client</th><th>Statut</th><th>Humeur</th><th>Réponse</th><th>Mis à jour</th></tr></thead>
+            <tbody>
+              <template x-for="t in tickets.items" :key="t.id">
+                <tr class="clickable" @click="openTicket(t.id)">
+                  <td class="mono small" x-text="t.ticket_number"></td>
+                  <td><strong x-text="t.subject"></strong><br><span class="muted small" x-text="t.message_count + ' message(s)' + (t.order_number ? ' · ' + t.order_number : '')"></span></td>
+                  <td><span x-text="t.company_name"></span><br><span class="muted small" x-text="t.contact_name"></span></td>
+                  <td><span class="status" :class="ticketStatusClass(t.status)" x-text="t.status"></span></td>
+                  <td><span class="sentiment" :class="sentimentClass(t.sentiment)" x-show="t.sentiment" x-text="t.sentiment"></span></td>
+                  <td><span x-show="t.answered" class="small muted">Répondu</span><span x-show="!t.answered" class="flag-unanswered">Non répondu</span></td>
+                  <td class="small" x-text="datetime(t.updated_at)"></td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <span x-text="num(tickets.total) + ' tickets · page ' + tickets.page + ' / ' + pages(tickets)"></span>
+          <button class="btn btn-ghost btn-sm" :disabled="tickets.page<=1" @click="loadTickets(tickets.page-1)">Précédente</button>
+          <button class="btn btn-ghost btn-sm" :disabled="tickets.page>=pages(tickets)" @click="loadTickets(tickets.page+1)">Suivante</button>
+        </div>
+      </section>
+
+      <!-- Conversation -->
+      <section x-show="adminTab==='tickets' && ticket">
+        <template x-if="ticket">
+          <div>
+            <button class="btn btn-link back" @click="ticket=null; loadTickets()">← Retour aux tickets</button>
+            <div class="page-head">
+              <div>
+                <span class="eyebrow" x-text="ticket.ticket_number"></span>
+                <h2 x-text="ticket.subject"></h2>
+                <p class="muted" style="margin:0">
+                  <a href="#" @click.prevent="openCustomer(ticket.customer_id)" x-text="ticket.company_name"></a>
+                  · <span x-text="ticket.contact_name"></span>
+                  <span x-show="ticket.order_number" x-text="' · commande ' + ticket.order_number"></span>
+                  · ouvert le <span x-text="datetime(ticket.created_at)"></span>
+                </p>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+                <span class="sentiment" :class="sentimentClass(ticket.sentiment)" x-show="ticket.sentiment" x-text="ticket.sentiment"></span>
+                <label style="display:flex;gap:8px;align-items:center;font-weight:400">Statut
+                  <select class="inline" :value="ticket.status" @change="changeTicketStatus($event.target.value)">
+                    <template x-for="s in TICKET_STATUSES" :key="s"><option :value="s" :selected="s===ticket.status" x-text="s"></option></template>
+                  </select>
+                </label>
+              </div>
+            </div>
+            <div class="thread">
+              <template x-for="m in ticket.messages" :key="m.id">
+                <div class="msg" :class="'msg-' + m.sender_type"><div class="msg-meta" x-text="(m.sender_type==='client' ? ticket.contact_name : 'Support LutecIA') + ' · ' + datetime(m.created_at)"></div><span x-text="m.content"></span></div>
+              </template>
+            </div>
+            <form class="reply-box card" @submit.prevent="sendReply()">
+              <label>Votre réponse
+                <textarea x-model="reply.content" placeholder="Bonjour…" required></textarea>
+              </label>
+              <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+                <label style="display:flex;gap:8px;align-items:center;font-weight:400">Passer le ticket en
+                  <select class="inline" x-model="reply.status">
+                    <option value="">(statut inchangé)</option>
+                    <template x-for="s in TICKET_STATUSES" :key="s"><option :value="s" x-text="s"></option></template>
+                  </select>
+                </label>
+                <button class="btn btn-primary" type="submit" style="margin-left:auto">Envoyer la réponse</button>
+              </div>
+            </form>
+          </div>
+        </template>
+      </section>
+
+      <!-- ---------- Dashboard ---------- -->
+      <section x-show="adminTab==='dashboard'">
+        <div class="page-head">
+          <div><span class="eyebrow">Pilotage</span><h2>Tableau de <em>bord</em></h2></div>
+          <p class="muted small" style="margin:0" x-show="dash" x-text="dash ? 'Six derniers mois, depuis le ' + date(dash.period.start + ' 00:00:00') + ' · CA hors commandes annulées' : ''"></p>
+        </div>
+        <template x-if="!dash"><p class="loading">Chargement…</p></template>
+        <template x-if="dash">
+          <div>
+            <div class="kpis">
+              <div class="kpi"><div class="label">Chiffre d'affaires HT</div><div class="value" x-text="eur(dash.kpis.revenue_ht)"></div><div class="sub" x-text="eur(dash.kpis.revenue_ttc) + ' TTC'"></div></div>
+              <div class="kpi"><div class="label">Commandes</div><div class="value" x-text="num(dash.kpis.orders_count)"></div><div class="sub" x-text="num(dash.kpis.cancelled_count) + ' annulées'"></div></div>
+              <div class="kpi"><div class="label">Panier moyen HT</div><div class="value" x-text="eur(dash.kpis.average_basket_ht)"></div><div class="sub">par commande non annulée</div></div>
+              <div class="kpi"><div class="label">Taux d'annulation</div><div class="value" x-text="pct(dash.kpis.cancellation_rate)"></div><div class="sub">sur la période</div></div>
+              <div class="kpi"><div class="label">Tickets ouverts</div><div class="value" x-text="num(dash.support.open)"></div><div class="sub" x-text="num(dash.support.unanswered) + ' sans réponse · ' + num(dash.support.open_at_risk) + ' mécontents ou critiques'"></div></div>
+            </div>
+            <div class="charts">
+              <div class="chart-card full">
+                <h4>Chiffre d'affaires HT par mois et par catégorie</h4>
+                <p class="muted">Survolez une barre pour le détail du mois.</p>
+                <div class="chart-box"><canvas id="chart-monthly" role="img" aria-label="Chiffre d'affaires mensuel par catégorie"></canvas></div>
+              </div>
+              <div class="chart-card">
+                <h4>Chiffre d'affaires HT par catégorie</h4>
+                <p class="muted">Cumul sur six mois.</p>
+                <div class="chart-box" style="height:230px"><canvas id="chart-category" role="img" aria-label="Chiffre d'affaires par catégorie"></canvas></div>
+                <table style="margin-top:14px">
+                  <thead><tr><th>Catégorie</th><th class="num">Commandes</th><th class="num">Quantité</th><th class="num">CA HT</th></tr></thead>
+                  <tbody>
+                    <template x-for="c in dash.by_category" :key="c.category">
+                      <tr><td x-text="c.category"></td><td class="num" x-text="num(c.orders)"></td><td class="num" x-text="num(c.quantity)"></td><td class="num" x-text="eur(c.revenue_ht)"></td></tr>
+                    </template>
+                  </tbody>
+                </table>
+              </div>
+              <div class="chart-card">
+                <h4>Chiffre d'affaires HT par produit</h4>
+                <p class="muted">Couleur selon la catégorie du produit.</p>
+                <div class="chart-box" style="height:330px"><canvas id="chart-product" role="img" aria-label="Chiffre d'affaires par produit"></canvas></div>
+              </div>
+              <div class="chart-card full">
+                <h4>Détail par produit</h4>
+                <div class="table-wrap" style="border:0">
+                  <table>
+                    <thead><tr><th>Produit</th><th>Catégorie</th><th class="num">Commandes</th><th class="num">Quantité</th><th class="num">CA HT</th><th class="num">CA TTC</th></tr></thead>
+                    <tbody>
+                      <template x-for="p in dash.by_product" :key="p.product_id">
+                        <tr><td x-text="p.name"></td><td class="small" x-text="p.category"></td><td class="num" x-text="num(p.orders)"></td><td class="num" x-text="num(p.quantity) + ' ' + (p.unit_label==='jour' ? 'j' : p.unit_label==='session' ? 'sess.' : 'abo.')"></td><td class="num" x-text="eur(p.revenue_ht)"></td><td class="num" x-text="eur(p.revenue_ht * 1.2)"></td></tr>
+                      </template>
+                    </tbody>
+                    <tfoot><tr><td colspan="4">Total</td><td class="num" x-text="eur(dash.kpis.revenue_ht)"></td><td class="num" x-text="eur(dash.kpis.revenue_ttc)"></td></tr></tfoot>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Mois</th><th class="num">Commandes</th><th class="num">Annulées</th><th class="num">CA HT</th><th class="num">CA TTC</th></tr></thead>
+                <tbody>
+                  <template x-for="m in dash.monthly" :key="m.month">
+                    <tr><td x-text="month(m.month)"></td><td class="num" x-text="num(m.orders)"></td><td class="num" x-text="num(m.cancelled)"></td><td class="num" x-text="eur(m.revenue_ht)"></td><td class="num" x-text="eur(m.revenue_ttc)"></td></tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </template>
+      </section>
+    </div>
+  </main>
+</div>
+</template>
+
+<!-- =====================================================================
+     PIED DE PAGE, MODALES
+     ===================================================================== -->
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div>
+      <div class="brand-name">Lutec<span class="ia-i">I</span><span class="ia-a">A</span> Consulting SARL</div>
+      <div>Entreprise fictive · bac à sable pédagogique · données générées</div>
+    </div>
+    <button class="btn btn-ghost btn-sm" @click="modal='about'">À propos de ce logiciel</button>
+  </div>
+</footer>
+
+<!-- Connexion / création de compte -->
+<div class="overlay" x-show="modal==='login'" x-transition.opacity @click.self="modal=null" @keydown.escape.window="modal=null">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+    <button class="modal-close" @click="modal=null" aria-label="Fermer">×</button>
+    <span class="eyebrow">Espace client</span>
+    <h3 id="login-title" x-text="loginMode==='login' ? 'Connexion' : 'Créer un compte'"></h3>
+    <form class="form" @submit.prevent="submitLogin()">
+      <template x-if="loginMode==='register'">
+        <div class="form" style="gap:16px">
+          <label>Nom de l'entreprise <input type="text" required minlength="2" x-model="loginForm.company_name" autocomplete="organization"></label>
+          <label>Nom du contact <input type="text" required minlength="2" x-model="loginForm.contact_name" autocomplete="name"></label>
+        </div>
+      </template>
+      <label>Adresse e-mail professionnelle
+        <input type="email" required x-model="loginForm.email" placeholder="prenom.nom@entreprise.fr" autocomplete="email">
+      </label>
+      <div class="alert alert-err" x-show="loginError" x-text="loginError"></div>
+      <button class="btn btn-primary" type="submit" x-text="loginMode==='login' ? 'Se connecter' : 'Créer mon compte'"></button>
+      <p class="small muted" style="margin:0" x-show="loginMode==='login'">Pas encore client ? <button type="button" class="btn-link" @click="loginMode='register'; loginError=''">Créer un compte</button></p>
+      <p class="small muted" style="margin:0" x-show="loginMode==='register'">Déjà un compte ? <button type="button" class="btn-link" @click="loginMode='login'; loginError=''">Se connecter</button></p>
+    </form>
+  </div>
+</div>
+
+<!-- À propos -->
+<div class="overlay" x-show="modal==='about'" x-transition.opacity @click.self="modal=null" @keydown.escape.window="modal=null">
+  <div class="modal wide" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <button class="modal-close" @click="modal=null" aria-label="Fermer">×</button>
+    <img class="about-logo" src="img/marque/logo-le-sens-de-l-ia.png" alt="Le sens de l'IA, par Marc Dugué">
+    <h3 id="about-title">À propos de <em>LutecIA Sandbox</em></h3>
+    <p>Ce logiciel est un bac à sable pédagogique : le système d'information complet d'une entreprise fictive, LutecIA Consulting SARL, avec une base de données réaliste, pour apprendre à explorer des données, à brancher des serveurs MCP et à construire des agents IA.</p>
+    <p>Il est <strong>open source</strong>, publié sous <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">licence Apache 2.0</a>. Il a été créé par <strong>Marc Dugué</strong>, du <em>Sens de l'IA</em>.</p>
+    <div class="about-links">
+      <a class="btn btn-dark btn-sm" href="https://www.linkedin.com/in/marcdugue/" target="_blank" rel="noopener">Marc Dugué sur LinkedIn</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/marcdugue-hub" target="_blank" rel="noopener">GitHub de Marc Dugué</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/marcdugue-hub/lutecia-sandbox" target="_blank" rel="noopener">Code source du projet</a>
+    </div>
+    <div class="about-meta muted">
+      <p>Le logo et la marque « Le sens de l'IA » sont la propriété exclusive de Marc Dugué. Ils ne sont pas couverts par la licence Apache 2.0 et ne peuvent pas être réutilisés sans son autorisation.</p>
+      <p style="margin:0">LutecIA Consulting, ses clients, ses commandes et ses échanges sont entièrement fictifs. Toute ressemblance avec des organisations ou des personnes existantes serait fortuite.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" x-show="toastMsg" x-transition x-text="toastMsg" role="status"></div>
+</body>
+</html>

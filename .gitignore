@@ -1,0 +1,17 @@
+# Kit de marque (non publié)
+marque-sens-de-lia/
+/-
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Génération (fichiers intermédiaires)
+build/
+
+# Divers
+.DS_Store
+.claude/

@@ -1,0 +1,2 @@
+# Uniquement pour régénérer le corpus textuel avec tools/generate_data.py
+anthropic>=0.40
