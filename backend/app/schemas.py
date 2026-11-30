@@ -1,7 +1,11 @@
 """Modèles Pydantic : corps de requête et réponses de l'API (visibles dans /docs)."""
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
-from pydantic import BaseModel, EmailStr, Field
+from pydantic import BaseModel, Field, StringConstraints
+
+# Contrôle de forme volontairement simple : évite la dépendance optionnelle email-validator
+# (EmailStr), absente de nombreux environnements Python préinstallés (Anaconda, Homebrew…).
+Email = Annotated[str, StringConstraints(strip_whitespace=True, max_length=254, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")]
 
 OrderStatus = Literal["En attente de validation", "Validée", "En cours de livraison", "Terminée", "Annulée"]
 TicketStatus = Literal["Nouveau", "En cours", "En attente", "Terminé"]
@@ -34,13 +38,13 @@ class Customer(BaseModel):
 
 
 class LoginRequest(BaseModel):
-    email: EmailStr = Field(examples=["c.vasseur@valdeloire-indus.fr"])
+    email: Email = Field(examples=["c.vasseur@valdeloire-indus.fr"])
 
 
 class RegisterRequest(BaseModel):
     company_name: str = Field(min_length=2, examples=["Atelier Numérique du Vexin"])
     contact_name: str = Field(min_length=2, examples=["Lucie Ferrand"])
-    email: EmailStr = Field(examples=["l.ferrand@atelier-vexin.fr"])
+    email: Email = Field(examples=["l.ferrand@atelier-vexin.fr"])
     job_title: Optional[str] = None
     sector: Optional[str] = None
     city: Optional[str] = None
@@ -144,7 +148,7 @@ class TicketPage(BaseModel):
 
 class CreateTicketRequest(BaseModel):
     customer_id: Optional[int] = Field(default=None, description="Client connecté")
-    email: Optional[EmailStr] = Field(default=None, description="À défaut, e-mail d'un compte existant")
+    email: Optional[Email] = Field(default=None, description="À défaut, e-mail d'un compte existant")
     order_id: Optional[int] = None
     subject: str = Field(min_length=3, max_length=200)
     message: str = Field(min_length=5, max_length=10000)
