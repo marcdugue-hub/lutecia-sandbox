@@ -22,10 +22,12 @@ git clone https://github.com/marcdugue-hub/lutecia-sandbox.git
 cd lutecia-sandbox
 python3 -m venv .venv
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
-pip install -r requirements.txt
-python3 tools/seed.py              # recale les dates de la base sur aujourd'hui
-uvicorn backend.app.main:app --reload
+python -m pip install -r requirements.txt
+python tools/seed.py               # recale les dates de la base sur aujourd'hui
+python -m uvicorn backend.app.main:app --reload
 ```
+
+Toutes les commandes passent par `python -m …` : c'est toujours le Python de l'environnement virtuel `.venv` qui est utilisé, même si d'autres installations (Anaconda, Homebrew, python.org) fournissent leurs propres `pip` ou `uvicorn`. Dans un nouveau terminal, réactivez l'environnement (`source .venv/bin/activate`) avant de relancer le serveur.
 
 Puis ouvrez :
 
@@ -34,9 +36,14 @@ Puis ouvrez :
 
 Avec `make` : `make install`, `make seed`, `make run`.
 
-La base `data/lutecia.db` est fournie dans le dépôt : le site fonctionne même sans relancer `seed.py`. Mais les dates y sont figées au jour de sa création ; relancer `python3 tools/seed.py` les recale sur la date du jour pour que le tableau de bord (six derniers mois) reste alimenté. Le contenu (clients, commandes, textes des échanges) est identique à chaque exécution.
+La base `data/lutecia.db` est fournie dans le dépôt : le site fonctionne même sans relancer `seed.py`. Mais les dates y sont figées au jour de sa création ; relancer `python tools/seed.py` les recale sur la date du jour pour que le tableau de bord (six derniers mois) reste alimenté. Le contenu (clients, commandes, textes des échanges) est identique à chaque exécution.
 
 Tout fonctionne hors ligne : les polices et les bibliothèques JavaScript sont incluses.
+
+### En cas de problème au lancement
+
+- **`ModuleNotFoundError` ou `ImportError` au démarrage du serveur** (par exemple `No module named 'fastapi'`) : le serveur tourne avec un autre Python que celui de `.venv`. Vérifiez avec `which python` (le chemin doit se terminer par `.venv/bin/python`), réactivez l'environnement, puis relancez avec `python -m uvicorn …` plutôt que `uvicorn …`. Avec Anaconda, `conda deactivate` avant `source .venv/bin/activate` évite les mélanges.
+- **`address already in use`** : le port 8000 est déjà pris (une autre instance tourne ?). Arrêtez-la ou ajoutez `--port 8001`.
 
 ---
 
