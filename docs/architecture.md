@@ -13,7 +13,7 @@ LutecIA Sandbox est une application web monolithique volontairement simple, pens
 - une **base SQLite** fichier (`data/lutecia.db`), accédée avec le module standard `sqlite3` et du SQL explicite (pas d'ORM) ;
 - une **chaîne d'outils** (`tools/`) qui produit le corpus textuel puis construit la base de façon déterministe.
 
-Aucune authentification réelle, aucun service externe à l'exécution, aucun conteneur : `pip install` puis `uvicorn` suffisent.
+Aucune authentification réelle, aucun service externe à l'exécution, aucun conteneur : `python -m pip install` puis `python -m uvicorn` suffisent.
 
 ```mermaid
 flowchart LR
