@@ -15,21 +15,46 @@ Le projet sert de bac à sable aux stagiaires, profils métier comme développeu
 
 ## Démarrage rapide
 
-Prérequis : Python 3.11 ou plus récent.
+Prérequis : Python 3.11 ou plus récent. **Rien d'autre** : pas d'Apache, de Nginx, de WAMP ni de Laragon. Le serveur web est fourni par Python (`uvicorn`, installé par `requirements.txt`).
+
+**macOS / Linux**
 
 ```bash
 git clone https://github.com/marcdugue-hub/lutecia-sandbox.git
 cd lutecia-sandbox
 python3 -m venv .venv
-source .venv/bin/activate          # Windows : .venv\Scripts\activate
+source .venv/bin/activate
 python -m pip install -r requirements.txt
-python tools/seed.py               # recale les dates de la base sur aujourd'hui
+python tools/seed.py
 python -m uvicorn backend.app.main:app --reload
 ```
 
-Toutes les commandes passent par `python -m …` : c'est toujours le Python de l'environnement virtuel `.venv` qui est utilisé, même si d'autres installations (Anaconda, Homebrew, python.org) fournissent leurs propres `pip` ou `uvicorn`. Dans un nouveau terminal, réactivez l'environnement (`source .venv/bin/activate`) avant de relancer le serveur.
+**Windows** (invite de commandes `cmd`)
 
-Puis ouvrez :
+```bat
+git clone https://github.com/marcdugue-hub/lutecia-sandbox.git
+cd lutecia-sandbox
+py -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+python tools\seed.py
+python -m uvicorn backend.app.main:app --reload
+```
+
+Sous PowerShell, l'activation se fait avec `.venv\Scripts\Activate.ps1` ; si PowerShell la refuse (« l'exécution de scripts est désactivée »), lancez d'abord `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`, ou utilisez `cmd`.
+
+Une fois l'environnement activé, l'invite commence par `(.venv)` : si ce préfixe n'apparaît pas, l'activation a échoué et les paquets s'installeraient dans le Python du système.
+
+Ce que fait chaque étape :
+
+- `venv` puis `activate` : crée et active un environnement Python isolé, propre au projet ;
+- `pip install` : installe FastAPI, le serveur web `uvicorn` et leurs dépendances ;
+- `seed.py` : recale les dates de la base sur aujourd'hui (facultatif, voir plus bas) ;
+- `uvicorn` : **démarre le serveur web**. Il affiche `Uvicorn running on http://127.0.0.1:8000` puis reste au premier plan : c'est normal, laissez ce terminal ouvert tant que vous utilisez le site, et arrêtez-le avec `Ctrl+C`.
+
+Toutes les commandes passent par `python -m …` : c'est toujours le Python de l'environnement virtuel `.venv` qui est utilisé, même si d'autres installations (Anaconda, Homebrew, python.org) fournissent leurs propres `pip` ou `uvicorn`. Dans un nouveau terminal, réactivez l'environnement (`source .venv/bin/activate`, ou `.venv\Scripts\activate` sous Windows) avant de relancer le serveur.
+
+Puis ouvrez, dans votre navigateur :
 
 - **le site** : <http://127.0.0.1:8000>
 - **la documentation interactive de l'API (Swagger)** : <http://127.0.0.1:8000/docs>
@@ -44,6 +69,10 @@ Tout fonctionne hors ligne : les polices et les bibliothèques JavaScript sont i
 
 - **`ModuleNotFoundError` ou `ImportError` au démarrage du serveur** (par exemple `No module named 'fastapi'`) : le serveur tourne avec un autre Python que celui de `.venv`. Vérifiez avec `which python` (le chemin doit se terminer par `.venv/bin/python`), réactivez l'environnement, puis relancez avec `python -m uvicorn …` plutôt que `uvicorn …`. Avec Anaconda, `conda deactivate` avant `source .venv/bin/activate` évite les mélanges.
 - **`address already in use`** : le port 8000 est déjà pris (une autre instance tourne ?). Arrêtez-la ou ajoutez `--port 8001`.
+- **Windows : `'source' n'est pas reconnu en tant que commande interne`** : `source` est une commande macOS / Linux. Sous Windows, activez avec `.venv\Scripts\activate`.
+- **`ZoneInfoNotFoundError: 'No time zone found with key Europe/Paris'`** : le paquet `tzdata` manque (Python sous Windows n'embarque pas les fuseaux horaires). Il fait partie de `requirements.txt` : activez l'environnement et relancez `python -m pip install -r requirements.txt`.
+- **`seed.py: error: unrecognized arguments`** : sous Windows, `#` n'introduit pas de commentaire dans `cmd`. Ne recopiez que la commande, sans ce qui suit.
+- **Le site ne s'affiche pas sur <http://127.0.0.1:8000>** : vérifiez que le terminal où tourne `uvicorn` est toujours ouvert et affiche `Application startup complete`. Aucun autre serveur web n'est nécessaire ; un Laragon, WAMP ou XAMPP déjà lancé ne gêne pas, il écoute sur le port 80 et non sur le 8000.
 
 ---
 
